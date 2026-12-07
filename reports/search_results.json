@@ -1,0 +1,855 @@
+{
+ "generated": "2026-12-07T15:09:14Z",
+ "terms": [
+  "thunder"
+ ],
+ "partners": [
+  {
+   "ssp": "Magnite (Rubicon Project)",
+   "url": "https://rubiconproject.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "26064",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "26958",
+     "name": "THUNDER MONETIZATION PTE. LTD",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 3362
+  },
+  {
+   "ssp": "Xandr (AppNexus)",
+   "url": "https://acdn.adnxs.com/sellers/1d/appnexus/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "15426",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.com",
+     "seller_type": "BOTH",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "17417",
+     "name": "THUNDER Monetization PTE. LTD",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 1192
+  },
+  {
+   "ssp": "TripleLift",
+   "url": "https://cdn.3lift.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "14734",
+     "name": "Thunder Monetize",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "14740",
+     "name": "Thunder Monetize",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "14742",
+     "name": "THUNDER MONETIZE_HONGKONG",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "14751",
+     "name": "THUNDER MONETIZE_HONGKONG",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "14944",
+     "name": "THUNDER MONETIZE_HONGKONG",
+     "domain": "thunder-monetize.io",
+     "seller_type": "PUBLISHER",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "14943",
+     "name": "Thunder Monetize",
+     "domain": "thunder-monetize.ai",
+     "seller_type": "PUBLISHER",
+     "is_confidential": null
+    }
+   ],
+   "count": 8039
+  },
+  {
+   "ssp": "OpenX",
+   "url": "https://assets.openx.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "564972066",
+     "name": "THUNDER MONETIZATION PTE. LTD.",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 8240
+  },
+  {
+   "ssp": "Equativ",
+   "url": "https://ced-ns.sascdn.com/iab/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "4762",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": 0
+    },
+    {
+     "seller_id": "5026",
+     "name": "THUNDER MONETIZATION PTE LTD",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": 0
+    }
+   ],
+   "count": 2744
+  },
+  {
+   "ssp": "PubMatic",
+   "url": "https://cdn.pubmatic.com/sellers/data/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "168362",
+     "name": "Thunder Monetize PTE. LTD.",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "168363",
+     "name": "Thunder Monetize PTE. LTD.",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "168366",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "168367",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 6563
+  },
+  {
+   "ssp": "Media.net",
+   "url": "https://www.media.net/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "8CUI89K0D",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "8CU76268D",
+     "name": "THUNDER MONETIZATION PTE. LTD.",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "8CA7BO5Y1",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "8CAOK5V3Y",
+     "name": "THUNDER MONETIZATION PTE. LTD.",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "8CA50TT5J",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.io",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "8CAW31T3F",
+     "name": "THUNDER MONETIZATION PTE. LTD.",
+     "domain": "thunder-monetize.ai",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 2282
+  },
+  {
+   "ssp": "FreeWheel",
+   "url": "https://www.freewheel.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "sg1332502",
+     "name": "THUNDER MONETIZATION PTE. LTD",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "548888-r-524565",
+     "name": "THUNDER MONETIZATION PTE. LTD",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "548888-r-523319",
+     "name": "THUNDER MONETIZATION PTE. LTD",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 1885
+  },
+  {
+   "ssp": "Zeta Global",
+   "url": "https://ssp.zetaglobal.net/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "815",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "512",
+     "name": "THUNDER MONETIZATION PTE. LTD.",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 159
+  },
+  {
+   "ssp": "LoopMe",
+   "url": "https://loopme.ai/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "14557",
+     "name": "Spring Thunder Technology Limited",
+     "domain": "spring-thunder.com",
+     "seller_type": "PUBLISHER",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "20968",
+     "name": "THUNDER MONETIZATION PTE.",
+     "domain": "thunder-monetize.ai",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "20970",
+     "name": "THUNDER MONETIZATION PTE.  LTD",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 8836
+  },
+  {
+   "ssp": "Epsilon (Conversant)",
+   "url": "https://cpe.conversantmedia.com/assets/sellers/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "100863",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 1128
+  },
+  {
+   "ssp": "Adform",
+   "url": "https://adform.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "3428",
+     "name": "THUNDER MONETIZATION PTE. LTD.",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "3429",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 689
+  },
+  {
+   "ssp": "Nexxen",
+   "url": "https://unrulymedia.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "689559416",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.io",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "476748946",
+     "name": "THUNDER MONETIZATION PTE. LTD. ",
+     "domain": "thunder-monetize.ai",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 1620
+  },
+  {
+   "ssp": "Consumable",
+   "url": "https://consumable.com/sellers.json",
+   "error": "",
+   "matches": [],
+   "count": 153
+  },
+  {
+   "ssp": "Criteo",
+   "url": "https://www.criteo.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "NC7LXT",
+     "name": "THUNDER MONETIZATION PTE. LTD.",
+     "domain": "thunder-monetize.com",
+     "seller_type": "both",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "TVX1JK",
+     "name": "Thunder Monetize - App - Direct",
+     "domain": "thunder-monetize.ai",
+     "seller_type": "both",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "WS2D8N",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.com",
+     "seller_type": "publisher",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "TERO1F",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED - App - HK - Direct",
+     "domain": "thunder-monetize.io",
+     "seller_type": "publisher",
+     "is_confidential": null
+    }
+   ],
+   "count": 1705
+  },
+  {
+   "ssp": "Sonobi",
+   "url": null,
+   "error": "https://sonobi.com/sellers.json: HTTPError: HTTP Error 502: Bad Gateway; https://www.sonobi.com/sellers.json: HTTPError: HTTP Error 502: Bad Gateway",
+   "matches": []
+  },
+  {
+   "ssp": "Bright Mountain Media",
+   "url": "https://www.brightmountainmedia.com/sellers.json",
+   "error": "",
+   "matches": [],
+   "count": 172
+  },
+  {
+   "ssp": "Sovrn",
+   "url": "https://www.lijit.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "61407",
+     "name": "Thunder Racing",
+     "domain": "spaghettimodels.com",
+     "seller_type": "PUBLISHER",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "214902",
+     "name": "Thunder Road Inc",
+     "domain": "victorythunderroad.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "500520",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.com ",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "543478",
+     "name": "Thunder Monetization PTE. LTD.",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 7365
+  },
+  {
+   "ssp": "OneTag",
+   "url": "https://www.onetag.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "8dd8de7f341d57e",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.io",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": 0
+    }
+   ],
+   "count": 2373
+  },
+  {
+   "ssp": "Sharethrough",
+   "url": "https://sharethrough.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "g4qXILSV",
+     "name": "HongKong Thunder Solution - CTV - oRTB",
+     "domain": "thunder-monetize.com",
+     "seller_type": "PUBLISHER",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "UbYLkrys",
+     "name": "HongKong Thunder Solution - inapp - oRTB",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "wRgOcZeV",
+     "name": "THUNDER MONETIZATION - oRTB",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "4762",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": 0
+    },
+    {
+     "seller_id": "5026",
+     "name": "THUNDER MONETIZATION PTE LTD",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": 0
+    }
+   ],
+   "count": 5246
+  },
+  {
+   "ssp": "Smaato",
+   "url": "https://www.smaato.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "1100056110",
+     "name": "Hongkong Thunder Solution Limited",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "1100058954",
+     "name": "THUNDER MONETIZATION PTE. LTD.",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 2193
+  },
+  {
+   "ssp": "PubNative",
+   "url": "https://pubnative.net/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "1009988",
+     "name": "Thunder Monetize",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "1010067",
+     "name": "Thunder Monetize",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "1010068",
+     "name": "Thunder Monetize",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "1010069",
+     "name": "Thunder Monetize",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "1010070",
+     "name": "Thunder Monetize",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "1010071",
+     "name": "Thunder Monetize",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "1010072",
+     "name": "Thunder Monetize",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "1010073",
+     "name": "Thunder Monetize",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "1016991",
+     "name": "ThunderTech",
+     "domain": "globalandroidapps.online",
+     "seller_type": "PUBLISHER",
+     "is_confidential": null
+    }
+   ],
+   "count": 2918
+  },
+  {
+   "ssp": "E-Planning",
+   "url": "https://www.e-planning.net/sellers.json",
+   "error": "",
+   "matches": [],
+   "count": 244
+  },
+  {
+   "ssp": "Improve Digital",
+   "url": "https://www.improvedigital.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "2451",
+     "name": "HongKong Thunder Solution Limited",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "2505",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.com",
+     "seller_type": "BOTH",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "2999",
+     "name": "HONGKONG THUNDER SOLUTION LIMITED",
+     "domain": "thunder-monetize.io",
+     "seller_type": "BOTH",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "2998",
+     "name": "HongKong Thunder Limited PTE",
+     "domain": "thunder-monetize.ai",
+     "seller_type": "BOTH",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "3089",
+     "name": "HongKong Thunder Solution Limited",
+     "domain": "f5ibdm34gq-thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "3082",
+     "name": "HongKong Thunder Solution Limited",
+     "domain": "5giphpocuu-thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "3080",
+     "name": "HongKong Thunder Solution Limited",
+     "domain": "xx7abxhlal-thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "3090",
+     "name": "HongKong Thunder Solution Limited",
+     "domain": "wcv6y5naqi-thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "3081",
+     "name": "HongKong Thunder Solution Limited",
+     "domain": "hyzq7wj5x2-thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "3084",
+     "name": "HongKong Thunder Solution Limited",
+     "domain": "xum7e5wsh7-thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "3083",
+     "name": "HongKong Thunder Solution Limited",
+     "domain": "fwygfxq7q2-thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "3087",
+     "name": "HongKong Thunder Solution Limited",
+     "domain": "mupvl67cut-thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "3085",
+     "name": "HongKong Thunder Solution Limited",
+     "domain": "vq7uj4vy7h-thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "3086",
+     "name": "HongKong Thunder Solution Limited",
+     "domain": "a5xqavydbq-thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "2508",
+     "name": "HongKong Thunder Limited PTE",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "2509",
+     "name": "HongKong Thunder Limited PTE",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "1263_13225",
+     "name": "Viraj Kshatriya",
+     "domain": "droidthunder.com",
+     "seller_type": "PUBLISHER",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "1263_500003",
+     "name": "Thunder Monetize",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "1263_hl-338",
+     "name": "ArcadeThunder",
+     "domain": "arcadethunder.com",
+     "seller_type": "PUBLISHER",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "545_338",
+     "name": "ArcadeThunder",
+     "domain": "arcadethunder.com",
+     "seller_type": "PUBLISHER",
+     "is_confidential": null
+    }
+   ],
+   "count": 20298
+  },
+  {
+   "ssp": "InMobi",
+   "url": "https://www.inmobi.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "8bf67ed2dcc84e27af62e32a72352ca5",
+     "name": "Spring Thunder Technology Limited",
+     "domain": "spring-thunder.com",
+     "seller_type": "PUBLISHER",
+     "is_confidential": null
+    }
+   ],
+   "count": 3262
+  },
+  {
+   "ssp": "Ogury",
+   "url": "https://ogury.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "260f8f9c-5adc-46ca-9418-ed6ad8948af7",
+     "name": "THUNDER MONETIZATION PTE. LTD.",
+     "domain": "thunder-monetize.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 872
+  },
+  {
+   "ssp": "33Across",
+   "url": "https://www.33across.com/sellers.json",
+   "error": "",
+   "matches": [],
+   "count": 2180
+  },
+  {
+   "ssp": "Apester",
+   "url": "https://apester.com/sellers.json",
+   "error": "",
+   "matches": [],
+   "count": 414
+  },
+  {
+   "ssp": "Seedtag",
+   "url": "https://www.seedtag.com/sellers.json",
+   "error": "",
+   "matches": [],
+   "count": 1105
+  },
+  {
+   "ssp": "Triton Digital",
+   "url": "https://www.tritondigital.com/sellers.json",
+   "error": "",
+   "matches": [],
+   "count": 484
+  },
+  {
+   "ssp": "Index Exchange",
+   "url": "https://cdn.indexexchange.com/sellers.json",
+   "error": "",
+   "matches": [
+    {
+     "seller_id": "220189",
+     "name": "Thunder Monetization Pte Ltd",
+     "domain": "thunder-monetize.com",
+     "seller_type": "Intermediary",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "216513",
+     "name": "Thunder Monetization Pte Ltd",
+     "domain": "thunder-monetize.com",
+     "seller_type": "Intermediary",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "219174",
+     "name": "Thunder Monetization Pte Ltd",
+     "domain": "thunder-monetize.com",
+     "seller_type": "Intermediary",
+     "is_confidential": null
+    }
+   ],
+   "count": 4053
+  },
+  {
+   "ssp": "Yieldmo",
+   "url": null,
+   "error": "https://yieldmo.com/sellers.json: RemoteDisconnected: Remote end closed connection without response; https://www.yieldmo.com/sellers.json: RemoteDisconnected: Remote end closed connection without response",
+   "matches": []
+  }
+ ]
+}
