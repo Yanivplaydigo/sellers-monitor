@@ -89,6 +89,7 @@ a:hover{text-decoration:underline}
       <select id="fDays"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="0">All history</option></select>
       <label class="muted" style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="fWatch"> Watch list only</label>
       <label class="muted" style="display:flex;align-items:center;gap:6px" title="Google Open Bidding entries (domain google.com) churn every day across many SSPs"><input type="checkbox" id="fGoogle" checked> Hide google.com</label>
+      <label class="muted" style="display:flex;align-items:center;gap:6px" title="Sellers listed without a domain (mostly Improve Digital's long tail of small app developers)"><input type="checkbox" id="fNoDomain" checked> Hide sellers with no domain</label>
       <button id="csv">Download CSV</button>
     </div>
     <div class="scroll"><table>
@@ -146,7 +147,8 @@ function ours(list) {
 }
 
 const isGoogle = c => (c.domain || "").toLowerCase().replace(/^www\./, "") === "google.com";
-const noiseOk = c => !$("fGoogle").checked || !isGoogle(c);
+const noiseOk = c => (!$("fGoogle").checked || !isGoogle(c)) &&
+                      (!$("fNoDomain").checked || (c.domain || "").trim() !== "" || c.watched);
 
 function renderKpis() {
   const since = daysAgo(7), recent = changes.filter(c => c.date >= since && noiseOk(c));
@@ -198,12 +200,14 @@ function downloadCsv() {
   a.download = `sellers-changes-${new Date().toISOString().slice(0,10)}.csv`; a.click();
 }
 
-try { if (localStorage.getItem("hideGoogle") === "0") $("fGoogle").checked = false; } catch (e) {}
-$("fGoogle").addEventListener("input", () => {
-  try { localStorage.setItem("hideGoogle", $("fGoogle").checked ? "1" : "0"); } catch (e) {}
-  renderKpis();
+[["fGoogle", "hideGoogle"], ["fNoDomain", "hideNoDomain"]].forEach(([id, key]) => {
+  try { if (localStorage.getItem(key) === "0") $(id).checked = false; } catch (e) {}
+  $(id).addEventListener("input", () => {
+    try { localStorage.setItem(key, $(id).checked ? "1" : "0"); } catch (e) {}
+    renderKpis();
+  });
 });
-["q","fSsp","fType","fType2","fDays","fWatch","fGoogle"].forEach(id => $(id).addEventListener("input", applyFilters));
+["q","fSsp","fType","fType2","fDays","fWatch","fGoogle","fNoDomain"].forEach(id => $(id).addEventListener("input", applyFilters));
 $("prev").onclick = () => { page--; renderChanges(); };
 $("next").onclick = () => { page++; renderChanges(); };
 $("csv").onclick = downloadCsv;
