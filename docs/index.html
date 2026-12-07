@@ -88,6 +88,7 @@ a:hover{text-decoration:underline}
       <select id="fType2"><option value="">All seller types</option><option>PUBLISHER</option><option>INTERMEDIARY</option><option>BOTH</option></select>
       <select id="fDays"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="0">All history</option></select>
       <label class="muted" style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="fWatch"> Watch list only</label>
+      <label class="muted" style="display:flex;align-items:center;gap:6px" title="Google Open Bidding entries (domain google.com) churn every day across many SSPs"><input type="checkbox" id="fGoogle" checked> Hide google.com</label>
       <button id="csv">Download CSV</button>
     </div>
     <div class="scroll"><table>
@@ -144,8 +145,11 @@ function ours(list) {
   return list.map(o => `<span class="ours" title="${esc(o.name)} · ${esc(o.domain)}"><b>${esc(o.id)}</b> <span class="muted">${esc(o.name)} · ${esc((o.type || "").toLowerCase())}</span></span>`).join("<br>");
 }
 
+const isGoogle = c => (c.domain || "").toLowerCase().replace(/^www\./, "") === "google.com";
+const noiseOk = c => !$("fGoogle").checked || !isGoogle(c);
+
 function renderKpis() {
-  const since = daysAgo(7), recent = changes.filter(c => c.date >= since);
+  const since = daysAgo(7), recent = changes.filter(c => c.date >= since && noiseOk(c));
   $("kSsps").textContent = status ? status.ssps.length : "–";
   $("kAdd").textContent = fmtN(recent.filter(c => c.change === "added").length);
   $("kRem").textContent = fmtN(recent.filter(c => c.change === "removed").length);
@@ -165,7 +169,7 @@ function applyFilters() {
   const since = days ? daysAgo(days) : "";
   filtered = changes.filter(c =>
     (!since || c.date >= since) && (!ssp || c.ssp === ssp) && (!t || c.change === t) &&
-    (!st || c.seller_type === st) && (!watch || c.watched) &&
+    (!st || c.seller_type === st) && (!watch || c.watched) && noiseOk(c) &&
     (!q || `${c.name} ${c.domain} ${c.seller_id}`.toLowerCase().includes(q)));
   page = 0; renderChanges();
 }
@@ -194,7 +198,12 @@ function downloadCsv() {
   a.download = `sellers-changes-${new Date().toISOString().slice(0,10)}.csv`; a.click();
 }
 
-["q","fSsp","fType","fType2","fDays","fWatch"].forEach(id => $(id).addEventListener("input", applyFilters));
+try { if (localStorage.getItem("hideGoogle") === "0") $("fGoogle").checked = false; } catch (e) {}
+$("fGoogle").addEventListener("input", () => {
+  try { localStorage.setItem("hideGoogle", $("fGoogle").checked ? "1" : "0"); } catch (e) {}
+  renderKpis();
+});
+["q","fSsp","fType","fType2","fDays","fWatch","fGoogle"].forEach(id => $(id).addEventListener("input", applyFilters));
 $("prev").onclick = () => { page--; renderChanges(); };
 $("next").onclick = () => { page++; renderChanges(); };
 $("csv").onclick = downloadCsv;
