@@ -1,0 +1,25 @@
+name: sellers.json search
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [search.txt]
+permissions:
+  contents: write
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python search_sellers.py
+        env:
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+      - run: |
+          git config user.name "sellers-monitor"
+          git config user.email "sellers-monitor@users.noreply.github.com"
+          git add reports/search_results.json
+          git diff --cached --quiet || git commit -m "sellers.json search $(date -u +%F)"
+          git pull --rebase && git push
