@@ -10934,3 +10934,157 @@ date,ssp,change,seller_id,name,domain,seller_type,is_confidential,details
 2026-12-08,Index Exchange,removed,201875,0&1 Tecnologia (via Google OB),google.com,INTERMEDIARY,0,
 2026-12-08,Index Exchange,changed,201540,Telex.hu Zrt. (via Google OB),google.com,INTERMEDIARY,0,name: 'Van Masik Inc. (via Google OB)' → 'Telex.hu Zrt. (via Google OB)'
 2026-12-08,Index Exchange,changed,217538,Telex.hu Zrt.,telex.hu,PUBLISHER,0,name: 'Van Masik Inc.' → 'Telex.hu Zrt.'
+2026-12-09,Magnite (Rubicon Project),added,17508,Ride the World Inc.,advrider.com,PUBLISHER,0,
+2026-12-09,Magnite (Rubicon Project),added,22538,LABORE PTY LTD 2020,theurbanlist.com,PUBLISHER,0,
+2026-12-09,Magnite (Rubicon Project),added,28113,Google,google.com,INTERMEDIARY,0,
+2026-12-09,Magnite (Rubicon Project),added,29005,Express Network Private Limited,newindianexpress.com,PUBLISHER,0,
+2026-12-09,Magnite (Rubicon Project),added,29285,Nexstar Media Group,nexstar.tv,PUBLISHER,0,
+2026-12-09,Magnite (Rubicon Project),added,9190,"US Auto Parts Network, Inc.",usautoparts.net,PUBLISHER,0,
+2026-12-09,Magnite (Rubicon Project),removed,23086,SWASTHI'S RECIPES PTE. LTD.,indianhealthyrecipes.com,PUBLISHER,0,
+2026-12-09,Xandr (AppNexus),added,18081,ARKANA K.K.,arkana.co.jp,INTERMEDIARY,0,
+2026-12-09,Xandr (AppNexus),added,8108,Mind Tank LLC,mindtankmedia.com,PUBLISHER,0,
+2026-12-09,Xandr (AppNexus),removed,10721,Philo,philo.com,PUBLISHER,0,
+2026-12-09,Xandr (AppNexus),removed,11264,Origin Media,corp.originmedia.tv,INTERMEDIARY,0,
+2026-12-09,Xandr (AppNexus),removed,15120,STREAMLYN PTE LTD,stremlyn.com,INTERMEDIARY,0,
+2026-12-09,OpenX,added,680518913,ADMOB IGNION APPS (via EB),google.com,INTERMEDIARY,0,
+2026-12-09,OpenX,added,680518917,ADMOB Saras Technology And Consulting Service Pvt Ltd (via EB),google.com,INTERMEDIARY,0,
+2026-12-09,OpenX,added,680518921,ADMOB Bond Innovations LTD (via EB),google.com,INTERMEDIARY,0,
+2026-12-09,OpenX,added,680555822,ADMOB Rıdvan Kahveci (via EB),google.com,INTERMEDIARY,0,
+2026-12-09,OpenX,added,681249934,FLW USA LLC,flower-ads.com,INTERMEDIARY,0,
+2026-12-09,OpenX,added,681267883,GAM RGP ApS (via EB),google.com,INTERMEDIARY,0,
+2026-12-09,OpenX,added,681267890,ADMOB UandiSoft (via EB),google.com,INTERMEDIARY,0,
+2026-12-09,OpenX,added,681267894,ADMOB Daniel Eduard Ene (via EB),google.com,INTERMEDIARY,0,
+2026-12-09,OpenX,removed,562203806,Opera Software Ireland Limited (via EB),google.com,INTERMEDIARY,0,
+2026-12-09,Equativ,added,6093,Adomega,adomega.ae,PUBLISHER,0,
+2026-12-09,Equativ,changed,5323,Stingray,stingray.com,BOTH,0,seller_type: 'PUBLISHER' → 'BOTH'
+2026-12-09,PubMatic,added,168676,Jimoty,jmty.co.jp,PUBLISHER,0,
+2026-12-09,PubMatic,added,168677,KSL MEDIA LIMITED,hindutamil.in,PUBLISHER,0,
+2026-12-09,PubMatic,added,168678,"Bluekozmo, LLC",superfansports.com,PUBLISHER,0,
+2026-12-09,PubMatic,added,168681,52-entertainment,52-entertainment.com,PUBLISHER,0,
+2026-12-09,PubMatic,added,168683,Connatix,connatix.com,INTERMEDIARY,0,
+2026-12-09,PubMatic,changed,163066,TCL,tcl.com,PUBLISHER,0,name: 'TCL Mobi' → 'TCL'; domain: 'tclmobi.com' → 'tcl.com'
+2026-12-09,Media.net,removed,8CU4SHE46,"Stack Exchange, Inc.",stackoverflow.com,PUBLISHER,0,
+2026-12-09,Epsilon (Conversant),added,101366,Cinemoon TV,cinemoon.tv,PUBLISHER,0,
+2026-12-09,Epsilon (Conversant),added,101367,Ecommerce Enablers Pte. Ltd.,shopback.sg,PUBLISHER,0,
+2026-12-09,Epsilon (Conversant),added,101368,Ecommerce Enablers Pte. Ltd.,shopback.co.th,PUBLISHER,0,
+2026-12-09,Epsilon (Conversant),added,101369,Tapmind Technologies Pte Ltd,tapmind.com,BOTH,0,
+2026-12-09,Adform,added,3434,ADSORNOT MEDIA - FZCO,adsornot.com,BOTH,0,
+2026-12-09,Adform,changed,2658,GroupM SK,wppmedia.com,INTERMEDIARY,0,domain: 'groupm.com' → 'wppmedia.com'
+2026-12-09,Nexxen,added,752227165,Google - BROLLIE ENTERTAINMENT PTY LTD,google.com,INTERMEDIARY,0,
+2026-12-09,Nexxen,changed,2358675257,Google TED Conferences LLC,google.com,INTERMEDIARY,0,name: 'TED Conferences LLC' → 'Google TED Conferences LLC'; domain: 'ted.com' → 'google.com'
+2026-12-09,Nexxen,changed,509064281,Google - AOL,google.com,INTERMEDIARY,0,name: 'google' → 'Google - AOL'
+2026-12-09,Nexxen,changed,630770191,Google - Venatus,google.com,INTERMEDIARY,0,name: 'Venatus' → 'Google - Venatus'; domain: 'https://www.venatus.com/' → 'google.com'
+2026-12-09,Criteo,added,SQ1K2W,News Pty Limited,newscorpaustralia.com,PUBLISHER,0,
+2026-12-09,OneTag,added,98b8237658a1414,BidsVision,bidsvision.com,INTERMEDIARY,0,
+2026-12-09,OneTag,added,98cb289475c11ce-OB,arabpsy-OB,google.com,INTERMEDIARY,0,
+2026-12-09,OneTag,added,98cc3916355e89c-OB,Rincón del Bienestar-OB,google.com,INTERMEDIARY,0,
+2026-12-09,OneTag,removed,79ad4f24532ee00,Axel Springer España S.A.,axelspringer.es,PUBLISHER,0,
+2026-12-09,OneTag,removed,7ea31ecb8b83644,Akrew,akrew.com,PUBLISHER,0,
+2026-12-09,OneTag,changed,8db071771c0f9c7,STN Video ULC. d/b/a Minute Media,stnvideo.com,INTERMEDIARY,0,seller_type: 'BOTH' → 'INTERMEDIARY'
+2026-12-09,Sharethrough,added,5048-OB,MVS Digital (via OB),google.com,INTERMEDIARY,0,
+2026-12-09,Sharethrough,added,6092,Edge Technology Services,,PUBLISHER,0,
+2026-12-09,Sharethrough,changed,5418,Adspin Technology Solutions Limited,adspin.io,BOTH,0,name: 'SpinX Pte Ltd' → 'Adspin Technology Solutions Limited'; domain: 'spinx.biz' → 'adspin.io'
+2026-12-09,Sharethrough,changed,6090,Infojobs BR,login.infojobs.com.br,PUBLISHER,0,seller_type: 'INTERMEDIARY' → 'PUBLISHER'
+2026-12-09,Sharethrough,changed,6091,CarpenterMedia,carpentermediagroup.com,PUBLISHER,0,seller_type: 'INTERMEDIARY' → 'PUBLISHER'
+2026-12-09,Smaato,added,1100052742,Bravestars Technology Joint Stock Company,ioplus.link,PUBLISHER,0,
+2026-12-09,Smaato,added,1100057264,EB DFP - Thinkplay (pub-6399328462701826),google.com,INTERMEDIARY,0,
+2026-12-09,Smaato,removed,1100049216,Venatus,venatus.com,INTERMEDIARY,0,
+2026-12-09,Smaato,removed,1100057391,FinalFlow,finalflow.co.kr,PUBLISHER,0,
+2026-12-09,PubNative,added,1018532,Zedge,zedge.net,PUBLISHER,0,
+2026-12-09,PubNative,added,1018533,App Generation,appgeneration.com,PUBLISHER,0,
+2026-12-09,PubNative,changed,1010204,HURELAX,hungrystudio.com,PUBLISHER,0,domain: 'hurelax.com' → 'hungrystudio.com'
+2026-12-09,Improve Digital,added,1602_116250,Petite Maison s.r.l.,cosedamamme.it,PUBLISHER,0,
+2026-12-09,Improve Digital,added,1602_116933,Ecaballus,horsetalk.co.nz,PUBLISHER,0,
+2026-12-09,Improve Digital,added,1602_130645,Alain Folletete,moto-trip.com,PUBLISHER,0,
+2026-12-09,Improve Digital,added,1602_132275,Rafael Machado,nabaladadomariobros.com,PUBLISHER,0,
+2026-12-09,Improve Digital,added,1602_133816,Tomohide Kamei,nextlabs.jp,PUBLISHER,0,
+2026-12-09,Improve Digital,added,1602_85149,Theodore Lander,severemma.com,PUBLISHER,0,
+2026-12-09,Improve Digital,added,1602_85337,Delmar peres morais junior Junior,gremiopedia.com,PUBLISHER,0,
+2026-12-09,Improve Digital,added,1602_86665,Brad Kovach,terrain-mag.com,PUBLISHER,0,
+2026-12-09,Improve Digital,added,1602_92945,Valerio Capello,elfqrin.com,PUBLISHER,0,
+2026-12-09,Improve Digital,added,3092,Bid8 LTD,bid8.com,INTERMEDIARY,0,
+2026-12-09,Improve Digital,added,3093,Famobi GmbH via Google Exchange Bidding,google.com,INTERMEDIARY,0,
+2026-12-09,Improve Digital,added,3094,Ogury Ltd,ogury.com,PUBLISHER,0,
+2026-12-09,Improve Digital,added,3095,Twiago GmbH,twiago.com,PUBLISHER,0,
+2026-12-09,Improve Digital,added,3096,POMO Media Group s.r.o.,csfd.cz,PUBLISHER,0,
+2026-12-09,Improve Digital,added,3097,VideoShakers S.L.,videoshakers.tv,PUBLISHER,0,
+2026-12-09,Improve Digital,removed,1602_101107,WW inc.,umaburo.com,PUBLISHER,0,
+2026-12-09,Improve Digital,removed,1602_108004,MIKA FUNAKUBO,spark-ginger.jp,PUBLISHER,0,
+2026-12-09,Improve Digital,removed,1602_112498,Shota Kawano,shotalab.com,PUBLISHER,0,
+2026-12-09,Improve Digital,removed,1602_122325,"unbound, Inc.",bukatsunavi.com,PUBLISHER,0,
+2026-12-09,Improve Digital,removed,1602_124088,ryota sawanishi,mecha-basic.com,PUBLISHER,0,
+2026-12-09,Improve Digital,removed,1602_26855,Sabino Quilca Zegarra,danzasdelperu.club,PUBLISHER,0,
+2026-12-09,Improve Digital,removed,1602_30255,Alexander Lebedev,real-vin.com,PUBLISHER,0,
+2026-12-09,Improve Digital,removed,1602_46882,,folhadarepublica.com,PUBLISHER,0,
+2026-12-09,Improve Digital,removed,1602_50245,Eric  Quenehen,vipphotographes.fr,PUBLISHER,0,
+2026-12-09,Improve Digital,removed,1602_86166,Sascha Blum,kodinerds.net,PUBLISHER,0,
+2026-12-09,Improve Digital,changed,1602_1058,FRANOL Services,riskassur-hebdo.com,PUBLISHER,0,domain: 'notre-siecle.com' → 'riskassur-hebdo.com'
+2026-12-09,Improve Digital,changed,1602_120839,Leblogauto.com,leblogfinance.com,PUBLISHER,0,domain: 'leblogluxe.com' → 'leblogfinance.com'
+2026-12-09,Improve Digital,changed,1602_128644,Maik Möhring,fhm-online.de,PUBLISHER,0,domain: 'sky-flight.de' → 'fhm-online.de'
+2026-12-09,Improve Digital,changed,1602_131285,HIROYUKI MOTOORI,gamex.jp,PUBLISHER,0,domain: 'funshitsu.com' → 'gamex.jp'
+2026-12-09,Improve Digital,changed,1602_132547,Areesha Bibi,dilutionscalculator.com,PUBLISHER,0,name: 'Safdar Maaz' → 'Areesha Bibi'
+2026-12-09,Improve Digital,changed,1602_132951,Nabila Bibi,lawnscal.co.uk,PUBLISHER,0,name: 'Company Epesoft' → 'Nabila Bibi'
+2026-12-09,Improve Digital,changed,1602_133311,Nabila Bibi,areascode.us,PUBLISHER,0,name: 'Area Code' → 'Nabila Bibi'
+2026-12-09,Improve Digital,changed,1602_133670,Areesha Bibi,faithfultoday.com,PUBLISHER,0,name: 'Emmanuel Peter' → 'Areesha Bibi'
+2026-12-09,Improve Digital,changed,1602_15913,Aleksey Nilov,ru24.pro,PUBLISHER,0,domain: 'sportsweek.org' → 'ru24.pro'
+2026-12-09,Improve Digital,changed,1602_21008,Erwin Siagian,ahhaaurelfans.co,PUBLISHER,0,domain: 'technology-portfolio.net' → 'ahhaaurelfans.co'
+2026-12-09,Improve Digital,changed,1602_21896,"A.R.E.A., S.L.",heraldicapellido.com,PUBLISHER,0,domain: 'heraldicabc.com' → 'heraldicapellido.com'
+2026-12-09,Improve Digital,changed,1602_40832,Markus Tietje,mobi-test.de,PUBLISHER,0,domain: 'marktie.de' → 'mobi-test.de'
+2026-12-09,Improve Digital,changed,1602_44528,Marcio Gomes Xavier - EPP,ryxy.online,PUBLISHER,0,domain: 'deliciasweb.com' → 'ryxy.online'
+2026-12-09,Improve Digital,changed,1602_50244,Ads Plus Limited,app-tipps.com,PUBLISHER,0,domain: 'recovercovid.com' → 'app-tipps.com'
+2026-12-09,Improve Digital,changed,1602_59713,Hendrik Schulenkorf,entertainlife.de,PUBLISHER,0,domain: 'filmzeit.net' → 'entertainlife.de'
+2026-12-09,Improve Digital,changed,1602_6458,jun rao,programmerall.com,PUBLISHER,0,domain: 'programmersought.com' → 'programmerall.com'
+2026-12-09,Improve Digital,changed,1602_97877,Kanako Anyoji,hikkoshi-daimyo.com,PUBLISHER,0,domain: 'ryokou-recommend.com' → 'hikkoshi-daimyo.com'
+2026-12-09,Improve Digital,changed,545_15359,DevAppsKe,dressupwho.online,PUBLISHER,0,domain: 'kikigame.studio' → 'dressupwho.online'
+2026-12-09,Improve Digital,changed,545_16217,MashoGames,alltamashebi.ge,PUBLISHER,0,domain: 'mashogames.com' → 'alltamashebi.ge'
+2026-12-09,Improve Digital,changed,545_17070,yipogames,oyna.io,PUBLISHER,0,domain: 'playgames.me' → 'oyna.io'
+2026-12-09,Improve Digital,changed,545_17445,ataoyun,xn--kzoyunlaroyna-39bi.com,PUBLISHER,0,domain: 'oyunsitesi.info' → 'xn--kzoyunlaroyna-39bi.com'
+2026-12-09,Improve Digital,changed,545_17964,SlotoGames,sudoku-gaming.com,PUBLISHER,0,domain: 'blackjack-gaming.net' → 'sudoku-gaming.com'
+2026-12-09,Improve Digital,changed,545_18200,GM - Good Media,slope.space,PUBLISHER,0,domain: 'motox3m.co' → 'slope.space'
+2026-12-09,Improve Digital,changed,545_19791,Nem-Juegos,caparazon-movil.tk,PUBLISHER,0,domain: '7nem.tk' → 'caparazon-movil.tk'
+2026-12-09,Improve Digital,changed,545_20212,Tntawy,girlg.net,PUBLISHER,0,domain: 'girls2.games' → 'girlg.net'
+2026-12-09,Improve Digital,changed,545_20298,ixigames,4fangames.com,PUBLISHER,0,domain: 'ixigames.com' → '4fangames.com'
+2026-12-09,Improve Digital,changed,545_20599,conguyenict,f5game.net,PUBLISHER,0,domain: '123gamehay.com' → 'f5game.net'
+2026-12-09,Improve Digital,changed,545_20653,zakariaelahbabi,lahbabiceo.com,PUBLISHER,0,domain: 'jilfarid.com' → 'lahbabiceo.com'
+2026-12-09,Improve Digital,changed,545_21267,MidasTech,best-games.co,PUBLISHER,0,domain: 'hot-games.net' → 'best-games.co'
+2026-12-09,Improve Digital,changed,545_23482,Aspirebit Technolab LLC,obtook.com,PUBLISHER,0,domain: 'igamee.com' → 'obtook.com'
+2026-12-09,Improve Digital,changed,545_23714,DCN,vaogames.com,PUBLISHER,0,domain: 'xaogame.com' → 'vaogames.com'
+2026-12-09,Improve Digital,changed,545_23822,XANIA MEDIA ETS,swixgames.com,PUBLISHER,0,domain: 'xaniagames.com' → 'swixgames.com'
+2026-12-09,Improve Digital,changed,545_25417,RIJADE,gamejeux.com,PUBLISHER,0,domain: 'rijade.com' → 'gamejeux.com'
+2026-12-09,Improve Digital,changed,545_26039,InvestingClassroomAps,uno-online.dk,PUBLISHER,0,domain: 'online-kabaler.dk' → 'uno-online.dk'
+2026-12-09,Improve Digital,changed,545_26493,Personal,joyunblockedgames.com,PUBLISHER,0,domain: 'snipgames.com' → 'joyunblockedgames.com'
+2026-12-09,Improve Digital,changed,545_27663,Goldenhub Technology Private Limited,retrobowl2.io,PUBLISHER,0,domain: 'gamereo.com' → 'retrobowl2.io'
+2026-12-09,Improve Digital,changed,545_28388,hrefgo,blockblastunblocked.org,PUBLISHER,0,domain: 'blockblast.co' → 'blockblastunblocked.org'
+2026-12-09,Improve Digital,changed,545_28695,rymgames,sprunkigaming.com,PUBLISHER,0,domain: 'sprunkionline.com' → 'sprunkigaming.com'
+2026-12-09,Improve Digital,changed,545_29188,person Bussiness,bsyuxing.com,PUBLISHER,0,domain: 'wxpybj.com' → 'bsyuxing.com'
+2026-12-09,Improve Digital,changed,545_29771,LupineVault,lupine.red,PUBLISHER,0,domain: 'lupinevault.com' → 'lupine.red'
+2026-12-09,Improve Digital,changed,545_30710,shu xia keji,holepeople.org,PUBLISHER,0,domain: 'dreamyroom.net' → 'holepeople.org'
+2026-12-09,Improve Digital,changed,545_31244,hamza nahri,ovogameonline.com,PUBLISHER,0,domain: 'type-racer.com' → 'ovogameonline.com'
+2026-12-09,Improve Digital,changed,545_41993,tonyxy,5stone.net,PUBLISHER,0,domain: '' → '5stone.net'
+2026-12-09,InMobi,added,12a9a79d60214a40a444a6103b81747c,Start.IO Premium,start.io,INTERMEDIARY,0,
+2026-12-09,InMobi,added,325e8b8bd6c74417815cd3362beb3995,QIANFAN HONG KONG LIMITED,petalflow.irsgame.com.ai,PUBLISHER,0,
+2026-12-09,InMobi,added,3a12457c3f224d0c8a93b0f4b873b53f,"AIRFRONT, Inc.",airfront.co.jp,PUBLISHER,0,
+2026-12-09,InMobi,added,663a5e4820a94545af6949ef66a622e1,leo‘s coding,backpack.games,PUBLISHER,0,
+2026-12-09,InMobi,removed,2d13a66eccd04787a04a1841d8b9ac34,Softnextit,softnextit.net,PUBLISHER,0,
+2026-12-09,InMobi,removed,689244c2883d43c4a5989fe93fffb388,App Business Ventures LLC,google.com,INTERMEDIARY,0,
+2026-12-09,InMobi,removed,a373507a1bd04397a415d0240c41b61c,MOONLABS GAME STUDIOS LTDA,moonlabs.com,PUBLISHER,0,
+2026-12-09,InMobi,removed,c581e6f765904c7a8d5a6e138fcc5a05,SCALEX PRIVATE LIMITED,stepxhealth.in,PUBLISHER,0,
+2026-12-09,InMobi,changed,a4f0d534d06a4f4e8c3b3803531e2ea8,"HD GREAT GAMES CO., LTD",hdgreatgame.com,PUBLISHER,0,"name: 'HD GREAT GAMES COMPANY LIMITED' → 'HD GREAT GAMES CO., LTD'"
+2026-12-09,Ogury,added,ec4065af-2c62-4bad-bc1d-2875c937290d,TRACE GLOBAL,trace.tv,PUBLISHER,0,
+2026-12-09,Ogury,removed,3e770783-f524-40d7-82aa-eb3a91775983,The Rainbow Hub.,therainbowhub.com,PUBLISHER,0,
+2026-12-09,Ogury,removed,f0f12228b66c6f9e4f8471bc93be1791,Next Media Solutions,rmcbfm-ads.com,PUBLISHER,0,
+2026-12-09,33Across,added,c155fe242a9757ea10,WeAre365,adgoat.io,PUBLISHER,0,
+2026-12-09,Seedtag,added,6a83252f5a7d8a000798f7ed,Apex Flow Technologies,apexflowtechnologies.com,INTERMEDIARY,0,
+2026-12-09,Index Exchange,added,222834,Business Animals s.r.o. (via Google OB),google.com,INTERMEDIARY,0,
+2026-12-09,Index Exchange,added,222844,n-Track S.r.l. (via Google OB),google.com,INTERMEDIARY,0,
+2026-12-09,Index Exchange,added,222854,Arena Kom OOD (GSMArena),gsmarena.com,PUBLISHER,0,
+2026-12-09,Index Exchange,added,222874,zMaticoo Inc (Supply),zmaticoo.com,INTERMEDIARY,0,
+2026-12-09,Index Exchange,added,222894,Park4night (AppMobilEdition SAS),park4night.com,PUBLISHER,0,
+2026-12-09,Index Exchange,removed,183776,"Ranker, Inc.",ranker.com,PUBLISHER,0,
+2026-12-09,Index Exchange,removed,185066,Publishers Clearing House (via Google OB),google.com,INTERMEDIARY,0,
+2026-12-09,Index Exchange,removed,189460,FantasyPros,fantasypros.com,PUBLISHER,0,
+2026-12-09,Index Exchange,removed,192039,DoGTech LLC,denofgeek.com,PUBLISHER,0,
+2026-12-09,Index Exchange,removed,195584,MediaLabAi Inc,media-lab.ai,PUBLISHER,0,
+2026-12-09,Index Exchange,removed,205648,Associated Broadcasting Company Private Limited,tv9hindi.com,PUBLISHER,0,
+2026-12-09,Index Exchange,removed,205763,UOL Brazil,uol.com.br,PUBLISHER,0,
+2026-12-09,Index Exchange,removed,209430,PT Integra Archipelago Media (via Google OB),google.com,INTERMEDIARY,0,
