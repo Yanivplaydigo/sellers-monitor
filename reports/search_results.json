@@ -1,7 +1,9 @@
 {
- "generated": "2026-12-07T15:09:14Z",
+ "generated": "2026-12-16T10:16:46Z",
  "terms": [
-  "thunder"
+  "thebrave",
+  "playdigo",
+  "yaggdigo"
  ],
  "partners": [
   {
@@ -10,21 +12,14 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "26064",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "26958",
-     "name": "THUNDER MONETIZATION PTE. LTD",
-     "domain": "thunder-monetize.com",
+     "seller_id": "24752",
+     "name": "Brave People Ltd",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     }
    ],
-   "count": 3362
+   "count": 3368
   },
   {
    "ssp": "Xandr (AppNexus)",
@@ -32,17 +27,31 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "15426",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.com",
+     "seller_id": "12061",
+     "name": "Brave People Ltd",
+     "domain": "thebrave.io",
      "seller_type": "BOTH",
      "is_confidential": null
     },
     {
-     "seller_id": "17417",
-     "name": "THUNDER Monetization PTE. LTD",
-     "domain": "thunder-monetize.com",
+     "seller_id": "12878",
+     "name": "Brave People Ltd 3",
+     "domain": "thebrave.io",
+     "seller_type": "BOTH",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "14080",
+     "name": "Brave People Ltd 5",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "18005",
+     "name": "YAGGDIGO LTD",
+     "domain": "playdigo.com",
+     "seller_type": "BOTH",
      "is_confidential": null
     }
    ],
@@ -54,64 +63,56 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "14734",
-     "name": "Thunder Monetize",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "14740",
-     "name": "Thunder Monetize",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "14742",
-     "name": "THUNDER MONETIZE_HONGKONG",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "14751",
-     "name": "THUNDER MONETIZE_HONGKONG",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "14944",
-     "name": "THUNDER MONETIZE_HONGKONG",
-     "domain": "thunder-monetize.io",
+     "seller_id": "12907",
+     "name": "Brave",
+     "domain": "thebrave.io",
      "seller_type": "PUBLISHER",
      "is_confidential": null
     },
     {
-     "seller_id": "14943",
-     "name": "Thunder Monetize",
-     "domain": "thunder-monetize.ai",
-     "seller_type": "PUBLISHER",
+     "seller_id": "12908",
+     "name": "Brave",
+     "domain": "thebrave.io",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "14814-EB",
+     "name": "Playdigo (via EB Network)",
+     "domain": "google.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "14814",
+     "name": "Playdigo",
+     "domain": "playdigo.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "14865",
+     "name": "Brave",
+     "domain": "thebrave.io",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "14922",
+     "name": "Playdigo",
+     "domain": "playdigo.com",
+     "seller_type": "INTERMEDIARY",
      "is_confidential": null
     }
    ],
-   "count": 8039
+   "count": 8065
   },
   {
    "ssp": "OpenX",
    "url": "https://assets.openx.com/sellers.json",
    "error": "",
-   "matches": [
-    {
-     "seller_id": "564972066",
-     "name": "THUNDER MONETIZATION PTE. LTD.",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    }
-   ],
-   "count": 8240
+   "matches": [],
+   "count": 8305
   },
   {
    "ssp": "Equativ",
@@ -119,21 +120,28 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "4762",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.com",
+     "seller_id": "4343",
+     "name": "The Brave",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
      "is_confidential": 0
     },
     {
-     "seller_id": "5026",
-     "name": "THUNDER MONETIZATION PTE LTD",
-     "domain": "thunder-monetize.com",
+     "seller_id": "4865",
+     "name": "The Brave 2",
+     "domain": "thebrave.io",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": 0
+    },
+    {
+     "seller_id": "4880",
+     "name": "playdigo",
+     "domain": "playdigo.com",
      "seller_type": "INTERMEDIARY",
      "is_confidential": 0
     }
    ],
-   "count": 2744
+   "count": 2753
   },
   {
    "ssp": "PubMatic",
@@ -141,35 +149,21 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "168362",
-     "name": "Thunder Monetize PTE. LTD.",
-     "domain": "thunder-monetize.com",
+     "seller_id": "166409",
+     "name": "Playdigo",
+     "domain": "Playdigo.com",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     },
     {
-     "seller_id": "168363",
-     "name": "Thunder Monetize PTE. LTD.",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "168366",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "168367",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.com",
+     "seller_id": "166965",
+     "name": "Playdigo",
+     "domain": "Playdigo.com",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     }
    ],
-   "count": 6563
+   "count": 6580
   },
   {
    "ssp": "Media.net",
@@ -177,49 +171,21 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "8CUI89K0D",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.com",
+     "seller_id": "8CU9B72O6",
+     "name": "Brave People Ltd",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     },
     {
-     "seller_id": "8CU76268D",
-     "name": "THUNDER MONETIZATION PTE. LTD.",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "8CA7BO5Y1",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "8CAOK5V3Y",
-     "name": "THUNDER MONETIZATION PTE. LTD.",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "8CA50TT5J",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.io",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "8CAW31T3F",
-     "name": "THUNDER MONETIZATION PTE. LTD.",
-     "domain": "thunder-monetize.ai",
+     "seller_id": "8CUGG4P7J",
+     "name": "Playdigo",
+     "domain": "playdigo.com",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     }
    ],
-   "count": 2282
+   "count": 2287
   },
   {
    "ssp": "FreeWheel",
@@ -227,23 +193,44 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "sg1332502",
-     "name": "THUNDER MONETIZATION PTE. LTD",
-     "domain": "thunder-monetize.com",
+     "seller_id": "534608-r-524565",
+     "name": "BRAVEPEOPLELTD",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     },
     {
-     "seller_id": "548888-r-524565",
-     "name": "THUNDER MONETIZATION PTE. LTD",
-     "domain": "thunder-monetize.com",
+     "seller_id": "534608-r-523319",
+     "name": "BRAVEPEOPLELTD",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     },
     {
-     "seller_id": "548888-r-523319",
-     "name": "THUNDER MONETIZATION PTE. LTD",
-     "domain": "thunder-monetize.com",
+     "seller_id": "534605-r-524565",
+     "name": "Playdigo",
+     "domain": "playdigo.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "534605-r-523319",
+     "name": "Playdigo",
+     "domain": "playdigo.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "534605",
+     "name": "Playdigo Inc",
+     "domain": "playdigo.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "534608",
+     "name": "BRAVE PEOPLE LTD",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     }
@@ -256,21 +243,14 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "815",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "512",
-     "name": "THUNDER MONETIZATION PTE. LTD.",
-     "domain": "thunder-monetize.com",
+     "seller_id": "808",
+     "name": "Playdigo Inc",
+     "domain": "playdigo.com",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     }
    ],
-   "count": 159
+   "count": 160
   },
   {
    "ssp": "LoopMe",
@@ -278,28 +258,28 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "14557",
-     "name": "Spring Thunder Technology Limited",
-     "domain": "spring-thunder.com",
-     "seller_type": "PUBLISHER",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "20968",
-     "name": "THUNDER MONETIZATION PTE.",
-     "domain": "thunder-monetize.ai",
+     "seller_id": "11561",
+     "name": "BRAVE PEOPLE LTD",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     },
     {
-     "seller_id": "20970",
-     "name": "THUNDER MONETIZATION PTE.  LTD",
-     "domain": "thunder-monetize.com",
+     "seller_id": "12861",
+     "name": "PLAYDIGO INC.",
+     "domain": "playdigo.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "15575",
+     "name": "The Brave",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     }
    ],
-   "count": 8836
+   "count": 8975
   },
   {
    "ssp": "Epsilon (Conversant)",
@@ -307,14 +287,21 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "100863",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.com",
+     "seller_id": "100664",
+     "name": "Playdigo Inc",
+     "domain": "playdigo.com ",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "100396",
+     "name": "Brave People Ltd",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     }
    ],
-   "count": 1128
+   "count": 1133
   },
   {
    "ssp": "Adform",
@@ -322,21 +309,14 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "3428",
-     "name": "THUNDER MONETIZATION PTE. LTD.",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "3429",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.com",
+     "seller_id": "3214",
+     "name": "Playdigo Inc",
+     "domain": "playdigo.com",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     }
    ],
-   "count": 689
+   "count": 691
   },
   {
    "ssp": "Nexxen",
@@ -344,28 +324,43 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "689559416",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.io",
+     "seller_id": "3881266972",
+     "name": "Brave People Ltd",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     },
     {
-     "seller_id": "476748946",
-     "name": "THUNDER MONETIZATION PTE. LTD. ",
-     "domain": "thunder-monetize.ai",
+     "seller_id": "2099898025",
+     "name": "Playdigo Inc",
+     "domain": "Playdigo.com",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     }
    ],
-   "count": 1620
+   "count": 1616
   },
   {
    "ssp": "Consumable",
    "url": "https://consumable.com/sellers.json",
    "error": "",
-   "matches": [],
-   "count": 153
+   "matches": [
+    {
+     "seller_id": "2001583",
+     "name": "Playdigo Inc",
+     "domain": "playdigo.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "2001647",
+     "name": "Brave",
+     "domain": "thebrave.io",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 154
   },
   {
    "ssp": "Criteo",
@@ -373,35 +368,14 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "NC7LXT",
-     "name": "THUNDER MONETIZATION PTE. LTD.",
-     "domain": "thunder-monetize.com",
+     "seller_id": "RABCQ1",
+     "name": "Playdigo Inc",
+     "domain": "playdigo.com",
      "seller_type": "both",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "TVX1JK",
-     "name": "Thunder Monetize - App - Direct",
-     "domain": "thunder-monetize.ai",
-     "seller_type": "both",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "WS2D8N",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.com",
-     "seller_type": "publisher",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "TERO1F",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED - App - HK - Direct",
-     "domain": "thunder-monetize.io",
-     "seller_type": "publisher",
      "is_confidential": null
     }
    ],
-   "count": 1705
+   "count": 1701
   },
   {
    "ssp": "Sonobi",
@@ -413,7 +387,22 @@
    "ssp": "Bright Mountain Media",
    "url": "https://www.brightmountainmedia.com/sellers.json",
    "error": "",
-   "matches": [],
+   "matches": [
+    {
+     "seller_id": "2686735",
+     "name": "Playdigo",
+     "domain": "playdigo.com",
+     "seller_type": "intermediary",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "2686936",
+     "name": "BRAVE",
+     "domain": "thebrave.io",
+     "seller_type": "intermediary",
+     "is_confidential": null
+    }
+   ],
    "count": 172
   },
   {
@@ -422,30 +411,16 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "61407",
-     "name": "Thunder Racing",
-     "domain": "spaghettimodels.com",
-     "seller_type": "PUBLISHER",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "214902",
-     "name": "Thunder Road Inc",
-     "domain": "victorythunderroad.com",
+     "seller_id": "273050",
+     "name": "Brave",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     },
     {
-     "seller_id": "500520",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.com ",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "543478",
-     "name": "Thunder Monetization PTE. LTD.",
-     "domain": "thunder-monetize.com",
+     "seller_id": "489963",
+     "name": "Playdigo Inc",
+     "domain": "playdigo.com",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     }
@@ -458,14 +433,14 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "8dd8de7f341d57e",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.io",
+     "seller_id": "89211985ede1484",
+     "name": "Playdigo ",
+     "domain": "playdigo.com",
      "seller_type": "INTERMEDIARY",
      "is_confidential": 0
     }
    ],
-   "count": 2373
+   "count": 2376
   },
   {
    "ssp": "Sharethrough",
@@ -473,42 +448,63 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "g4qXILSV",
-     "name": "HongKong Thunder Solution - CTV - oRTB",
-     "domain": "thunder-monetize.com",
-     "seller_type": "PUBLISHER",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "UbYLkrys",
-     "name": "HongKong Thunder Solution - inapp - oRTB",
-     "domain": "thunder-monetize.com",
+     "seller_id": "CZ4W8fhF",
+     "name": "Playdigo - Prebid Server",
+     "domain": "playdigo.com",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     },
     {
-     "seller_id": "wRgOcZeV",
-     "name": "THUNDER MONETIZATION - oRTB",
-     "domain": "thunder-monetize.com",
+     "seller_id": "f0oQSO2J",
+     "name": "Playdigo - oRTB",
+     "domain": "playdigo.com",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     },
     {
-     "seller_id": "4762",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.com",
+     "seller_id": "ZqrIAHsE",
+     "name": "THE BRAVE",
+     "domain": "thebrave.io",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "Bc6D1WHS",
+     "name": "THE BRAVE - oRTB",
+     "domain": "thebrave.io",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "vFkhmOxL",
+     "name": "The Brave - OB",
+     "domain": "www.thebrave.io",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "4343",
+     "name": "The Brave",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
      "is_confidential": 0
     },
     {
-     "seller_id": "5026",
-     "name": "THUNDER MONETIZATION PTE LTD",
-     "domain": "thunder-monetize.com",
+     "seller_id": "4865",
+     "name": "The Brave 2",
+     "domain": "thebrave.io",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": 0
+    },
+    {
+     "seller_id": "4880",
+     "name": "playdigo",
+     "domain": "playdigo.com",
      "seller_type": "INTERMEDIARY",
      "is_confidential": 0
     }
    ],
-   "count": 5246
+   "count": 5255
   },
   {
    "ssp": "Smaato",
@@ -516,21 +512,28 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "1100056110",
-     "name": "Hongkong Thunder Solution Limited",
-     "domain": "thunder-monetize.com",
+     "seller_id": "1100059476",
+     "name": "brave",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     },
     {
-     "seller_id": "1100058954",
-     "name": "THUNDER MONETIZATION PTE. LTD.",
-     "domain": "thunder-monetize.com",
+     "seller_id": "1100060389",
+     "name": "playdigo",
+     "domain": "playdigo.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "1100060449",
+     "name": "braveweb",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     }
    ],
-   "count": 2193
+   "count": 2142
   },
   {
    "ssp": "PubNative",
@@ -538,76 +541,28 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "1009988",
-     "name": "Thunder Monetize",
-     "domain": "thunder-monetize.com",
+     "seller_id": "1018496",
+     "name": "Brave",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "1010067",
-     "name": "Thunder Monetize",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "1010068",
-     "name": "Thunder Monetize",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "1010069",
-     "name": "Thunder Monetize",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "1010070",
-     "name": "Thunder Monetize",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "1010071",
-     "name": "Thunder Monetize",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "1010072",
-     "name": "Thunder Monetize",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "1010073",
-     "name": "Thunder Monetize",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "1016991",
-     "name": "ThunderTech",
-     "domain": "globalandroidapps.online",
-     "seller_type": "PUBLISHER",
      "is_confidential": null
     }
    ],
-   "count": 2918
+   "count": 2928
   },
   {
    "ssp": "E-Planning",
    "url": "https://www.e-planning.net/sellers.json",
    "error": "",
-   "matches": [],
+   "matches": [
+    {
+     "seller_id": "7db503aa8cbe560e",
+     "name": "PLAYDIGO INC",
+     "domain": "playdigo.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
    "count": 244
   },
   {
@@ -616,234 +571,101 @@
    "error": "",
    "matches": [
     {
-     "seller_id": "2451",
-     "name": "HongKong Thunder Solution Limited",
-     "domain": "thunder-monetize.com",
+     "seller_id": "2542",
+     "name": "Playdigo, Inc.",
+     "domain": "playdigo.com",
      "seller_type": "INTERMEDIARY",
      "is_confidential": null
     },
     {
-     "seller_id": "2505",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.com",
-     "seller_type": "BOTH",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "2999",
-     "name": "HONGKONG THUNDER SOLUTION LIMITED",
-     "domain": "thunder-monetize.io",
-     "seller_type": "BOTH",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "2998",
-     "name": "HongKong Thunder Limited PTE",
-     "domain": "thunder-monetize.ai",
-     "seller_type": "BOTH",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "3089",
-     "name": "HongKong Thunder Solution Limited",
-     "domain": "f5ibdm34gq-thunder-monetize.com",
+     "seller_id": "1408",
+     "name": "Brave People Ltd",
+     "domain": "thebrave.io",
      "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "3082",
-     "name": "HongKong Thunder Solution Limited",
-     "domain": "5giphpocuu-thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "3080",
-     "name": "HongKong Thunder Solution Limited",
-     "domain": "xx7abxhlal-thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "3090",
-     "name": "HongKong Thunder Solution Limited",
-     "domain": "wcv6y5naqi-thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "3081",
-     "name": "HongKong Thunder Solution Limited",
-     "domain": "hyzq7wj5x2-thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "3084",
-     "name": "HongKong Thunder Solution Limited",
-     "domain": "xum7e5wsh7-thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "3083",
-     "name": "HongKong Thunder Solution Limited",
-     "domain": "fwygfxq7q2-thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "3087",
-     "name": "HongKong Thunder Solution Limited",
-     "domain": "mupvl67cut-thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "3085",
-     "name": "HongKong Thunder Solution Limited",
-     "domain": "vq7uj4vy7h-thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "3086",
-     "name": "HongKong Thunder Solution Limited",
-     "domain": "a5xqavydbq-thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "2508",
-     "name": "HongKong Thunder Limited PTE",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "2509",
-     "name": "HongKong Thunder Limited PTE",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "1263_13225",
-     "name": "Viraj Kshatriya",
-     "domain": "droidthunder.com",
-     "seller_type": "PUBLISHER",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "1263_500003",
-     "name": "Thunder Monetize",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "1263_hl-338",
-     "name": "ArcadeThunder",
-     "domain": "arcadethunder.com",
-     "seller_type": "PUBLISHER",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "545_338",
-     "name": "ArcadeThunder",
-     "domain": "arcadethunder.com",
-     "seller_type": "PUBLISHER",
      "is_confidential": null
     }
    ],
-   "count": 20298
+   "count": 20061
   },
   {
    "ssp": "InMobi",
    "url": "https://www.inmobi.com/sellers.json",
    "error": "",
-   "matches": [
-    {
-     "seller_id": "8bf67ed2dcc84e27af62e32a72352ca5",
-     "name": "Spring Thunder Technology Limited",
-     "domain": "spring-thunder.com",
-     "seller_type": "PUBLISHER",
-     "is_confidential": null
-    }
-   ],
-   "count": 3262
+   "matches": [],
+   "count": 3264
   },
   {
    "ssp": "Ogury",
    "url": "https://ogury.com/sellers.json",
    "error": "",
-   "matches": [
-    {
-     "seller_id": "260f8f9c-5adc-46ca-9418-ed6ad8948af7",
-     "name": "THUNDER MONETIZATION PTE. LTD.",
-     "domain": "thunder-monetize.com",
-     "seller_type": "INTERMEDIARY",
-     "is_confidential": null
-    }
-   ],
-   "count": 872
+   "matches": [],
+   "count": 879
   },
   {
    "ssp": "33Across",
    "url": "https://www.33across.com/sellers.json",
    "error": "",
-   "matches": [],
-   "count": 2180
+   "matches": [
+    {
+     "seller_id": "0010b00002MptSLAAZ",
+     "name": "Brave.io",
+     "domain": "thebrave.io",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    },
+    {
+     "seller_id": "001Pg0000197KcKIAU",
+     "name": "Playdigo",
+     "domain": "Playdigo.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 2181
   },
   {
    "ssp": "Apester",
    "url": "https://apester.com/sellers.json",
    "error": "",
-   "matches": [],
-   "count": 414
+   "matches": [
+    {
+     "seller_id": "1502",
+     "name": "playdigo",
+     "domain": "playdigo.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": 0
+    }
+   ],
+   "count": 415
   },
   {
    "ssp": "Seedtag",
    "url": "https://www.seedtag.com/sellers.json",
    "error": "",
-   "matches": [],
-   "count": 1105
+   "matches": [
+    {
+     "seller_id": "6b075fee2600f3338652803c",
+     "name": "Playdigo Inc",
+     "domain": "playdigo.com",
+     "seller_type": "INTERMEDIARY",
+     "is_confidential": null
+    }
+   ],
+   "count": 1116
   },
   {
    "ssp": "Triton Digital",
    "url": "https://www.tritondigital.com/sellers.json",
    "error": "",
    "matches": [],
-   "count": 484
+   "count": 483
   },
   {
    "ssp": "Index Exchange",
    "url": "https://cdn.indexexchange.com/sellers.json",
    "error": "",
-   "matches": [
-    {
-     "seller_id": "220189",
-     "name": "Thunder Monetization Pte Ltd",
-     "domain": "thunder-monetize.com",
-     "seller_type": "Intermediary",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "216513",
-     "name": "Thunder Monetization Pte Ltd",
-     "domain": "thunder-monetize.com",
-     "seller_type": "Intermediary",
-     "is_confidential": null
-    },
-    {
-     "seller_id": "219174",
-     "name": "Thunder Monetization Pte Ltd",
-     "domain": "thunder-monetize.com",
-     "seller_type": "Intermediary",
-     "is_confidential": null
-    }
-   ],
-   "count": 4053
+   "matches": [],
+   "count": 4055
   },
   {
    "ssp": "Yieldmo",
