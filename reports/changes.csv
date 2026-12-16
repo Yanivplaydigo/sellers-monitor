@@ -11899,3 +11899,182 @@ date,ssp,change,seller_id,name,domain,seller_type,is_confidential,details
 2026-12-14,InMobi,changed,14d9a03b9bcc4276be366126503ceca7,"Vesta Stream Studios, LLC",vestastream.com,BOTH,0,seller_type: 'PUBLISHER' → 'BOTH'
 2026-12-14,Ogury,added,7fe1a6be-ee07-4693-b6ab-6e558af4d727,Fun Drive Games INC,fundrivegames.com,PUBLISHER,0,
 2026-12-14,33Across,changed,c155fe242a9757ea10,WeAre365,mydeals365.com,PUBLISHER,0,domain: 'adgoat.io' → 'mydeals365.com'
+2026-12-16,Magnite (Rubicon Project),added,29091,TrustX Digital Advertising Services LLC,trustx.org,INTERMEDIARY,0,
+2026-12-16,Magnite (Rubicon Project),added,29191,Studio Sol Comunicaçao Digital,studiosol.com.br,PUBLISHER,0,
+2026-12-16,Magnite (Rubicon Project),added,29221,Omelete Desenvolvimento Cultural,omelete.com.br,PUBLISHER,0,
+2026-12-16,Magnite (Rubicon Project),removed,10651,Mixcloud Ltd.,mixcloud.com,PUBLISHER,0,
+2026-12-16,Magnite (Rubicon Project),removed,12272,Publishers Clearing House LLC,pch.com,PUBLISHER,0,
+2026-12-16,Magnite (Rubicon Project),removed,13238,Baidu Brasil Internet Ltda.,baidu.com,PUBLISHER,0,
+2026-12-16,Magnite (Rubicon Project),removed,27867,Adviser Media FZ-LLC,advisermedia.co,INTERMEDIARY,0,
+2026-12-16,TripleLift,added,14700,Prisma Media,prismamedia.com,INTERMEDIARY,0,
+2026-12-16,TripleLift,added,14700-EB,Prisma Media (via EB Network),google.com,INTERMEDIARY,0,
+2026-12-16,TripleLift,added,14902,LATV Network,latination.com,PUBLISHER,0,
+2026-12-16,TripleLift,added,14972-EB,LEMROCK AI (via EB Network),google.com,INTERMEDIARY,0,
+2026-12-16,TripleLift,added,14978,First Impression,firstimpression.io,INTERMEDIARY,0,
+2026-12-16,TripleLift,added,14979,First Impression,firstimpression.io,INTERMEDIARY,0,
+2026-12-16,TripleLift,added,14987,Apricot Programmatic Solutions,apricotads.io,PUBLISHER,0,
+2026-12-16,TripleLift,added,14987-EB,Apricot Programmatic Solutions (via EB Network),google.com,INTERMEDIARY,0,
+2026-12-16,TripleLift,added,14989,Truvid,truvid.com,INTERMEDIARY,0,
+2026-12-16,TripleLift,added,14989-EB,Truvid (via EB Network),google.com,INTERMEDIARY,0,
+2026-12-16,TripleLift,added,3054-EB,Dailymotion (via EB Network),google.com,INTERMEDIARY,0,
+2026-12-16,TripleLift,added,5926-EB,NBC Universal (via EB Network),google.com,INTERMEDIARY,0,
+2026-12-16,TripleLift,added,5966-EB,Future PLC (via EB Network),google.com,INTERMEDIARY,0,
+2026-12-16,TripleLift,added,7063-EB,Media Figaro (via EB Network),google.com,INTERMEDIARY,0,
+2026-12-16,OpenX,added,686439782,"U.S. News & World Report, L.P.",usnews.com,PUBLISHER,0,
+2026-12-16,OpenX,added,686723706,LatinX CTV LLC,latinxctv.com,PUBLISHER,0,
+2026-12-16,OpenX,added,686723719,Tricoast Media LLC,tricoastmedia.tv,PUBLISHER,0,
+2026-12-16,Equativ,added,3860-OB,Mediavine (via OB),google.com,INTERMEDIARY,0,
+2026-12-16,Equativ,changed,4121,BloxDigital,bloxdigital.com,INTERMEDIARY,0,seller_type: 'BOTH' → 'INTERMEDIARY'
+2026-12-16,PubMatic,added,168695,Associated Broadcasting Company Private Limited,tv9hindi.com,PUBLISHER,0,
+2026-12-16,PubMatic,added,168696,Monetize More,monetizemore.com,INTERMEDIARY,0,
+2026-12-16,PubMatic,added,168697,"StartApp, Inc.",start.io,INTERMEDIARY,0,
+2026-12-16,PubMatic,added,168698,Trebel,trebel.io,PUBLISHER,0,
+2026-12-16,PubMatic,changed,160116,Advista,advista.no,PUBLISHER,0,domain: '180.no' → 'advista.no'
+2026-12-16,PubMatic,changed,164517,My.Games,my.games,BOTH,0,name: 'apptimism' → 'My.Games'; domain: 'apptimism.com' → 'my.games'; seller_type: 'INTERMEDIARY' → 'BOTH'
+2026-12-16,PubMatic,changed,168623,Comcast,xfinity.com,PUBLISHER,0,domain: 'xfinity.com/' → 'xfinity.com'
+2026-12-16,Media.net,added,8CAOLRXU0,JamX,jamx.ai,INTERMEDIARY,0,
+2026-12-16,Media.net,added,8CU2PNJH5,STN Video,stnvideo.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22660,METAX SOFTWARE PTE. LTD.,,PUBLISHER,0,
+2026-12-16,LoopMe,added,22921,Koigon Interactive S.L.,koigon.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22922,Gabriel Mico Victoria,cdpoma.github.io,PUBLISHER,0,
+2026-12-16,LoopMe,added,22923,VDTruck LLC,vdtruck.net,PUBLISHER,0,
+2026-12-16,LoopMe,added,22924,KTOOM Studios,ktoomstudios.com.br,PUBLISHER,0,
+2026-12-16,LoopMe,added,22925,Tommy,google.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22926,Parbat Game Studio,parbatstudio.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22927,Samer Hajbater,github.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22928,ByAltun,byaltun.web.app,PUBLISHER,0,
+2026-12-16,LoopMe,added,22929,Le Quoc Kiet,vinpixstudio.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22930,MAXXINTERACTIVE,maxxinteractive.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22931,LUDU ENTERTAINMENT T.A.S,luduarts.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22932,Cozygames,handdaily.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22933,HCS Network,hcsnetwork.id,PUBLISHER,0,
+2026-12-16,LoopMe,added,22934,CATARAR INTL TRADING,pay9999.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22935,Oliaviz GmbH,oliaviz.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22936,haya,hc700.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22937,HK ED Technology Limited,questforvalor.top,PUBLISHER,0,
+2026-12-16,LoopMe,added,22939,Kontrabass Studios,kontrabassstudios.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22940,Parthiban Jayaraman,jayahemanthp.github.io,PUBLISHER,0,
+2026-12-16,LoopMe,added,22941,WillSoft,willsoftlabs.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22942,WRA Development LLC,countdowntothemouse.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22943,Frent Holdings LLC,tobiahwellness.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22944,houckmania.github.io,houckmania.github.io,PUBLISHER,0,
+2026-12-16,LoopMe,added,22945,Starlight Dream Limited,jingbiancountynourishingfoodcoltd.online,PUBLISHER,0,
+2026-12-16,LoopMe,added,22946,HK QUESTYLE TRADING LTD,658885.com,PUBLISHER,0,
+2026-12-16,LoopMe,added,22947,Marth Caldas,marthmash.bitbucket.io,PUBLISHER,0,
+2026-12-16,LoopMe,added,22948,BuzzMobi LIMITED,dawnofvalor.top,PUBLISHER,0,
+2026-12-16,Epsilon (Conversant),changed,101351,Telegraph Media Group Holdings Ltd,telegraph.co.uk,PUBLISHER,0,name: 'Telegraph' → 'Telegraph Media Group Holdings Ltd'
+2026-12-16,Criteo,removed,V12OMA,Eskimi,eskimi.com,INTERMEDIARY,0,
+2026-12-16,OneTag,added,2aacb5aca05120,,,PUBLISHER,1,
+2026-12-16,OneTag,added,7a03f57968589d0-OB,OHO Style (via OB),google.com,INTERMEDIARY,0,
+2026-12-16,OneTag,added,814dcb153f714d1-OB,GRY-ONLINE SA-OB,google.com,INTERMEDIARY,0,
+2026-12-16,OneTag,added,8b5ea964296619a-OB,1S VPN Free-OB,google.com,INTERMEDIARY,0,
+2026-12-16,OneTag,added,98095edd3291e20,Ezoic oRTB,ezoic.ai,BOTH,0,
+2026-12-16,OneTag,added,98e11ae1c199b02-OB,Abola.pt - Sociedade Vicra Desportiva S.A-OB,google.com,INTERMEDIARY,0,
+2026-12-16,OneTag,added,98e23dbf6e78870-OB,Adcooler LLC-OB,google.com,INTERMEDIARY,0,
+2026-12-16,OneTag,removed,76c99b08a2bb477,Conocer Digital Holdings Inc,mundonow.com,PUBLISHER,0,
+2026-12-16,OneTag,removed,7f4d2923ea87500-OB,FRVR Limited-OB,google.com,INTERMEDIARY,0,
+2026-12-16,OneTag,removed,837aa1b82701e3a,Marktplaats,marktplaats.nl,PUBLISHER,0,
+2026-12-16,OneTag,removed,96a46c13bc53f52-OB,Vinish.dev-OB,google.com,INTERMEDIARY,0,
+2026-12-16,Sharethrough,added,4633-OB,ProduPress (via OB),google.com,INTERMEDIARY,0,
+2026-12-16,Sharethrough,added,4955-OB,SayGames (via OB),google.com,INTERMEDIARY,0,
+2026-12-16,Smaato,removed,1100001274,Fingersoft Ltd,fingersoft.net,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100051000,KC Connekt Media Limited,connekt.ai,INTERMEDIARY,0,
+2026-12-16,Smaato,removed,1100055280,Onefootball GmbH - Prebid,onefootball.com,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100057011,TVSmiles,tvsmiles.tv,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100058490,Cox Media Group,cmg.com,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100058523,Wotcho TV,wotchotv.com,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100058524,Paramount Global,paramount.com,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100058528,Samsung,samsung.com,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100058530,Future Today,futuretodayinc.com,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100058531,Paramount Global,paramount.com,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100058536,Frndly TV,frndlytv.com,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100058538,Plex TV,plex.tv,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100058553,The E.W. Scripps Company Publica,scrippsnews.com,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100058555,Fuse Media,fusemedia.com,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100058562,ViewNexa,viewnexa.com,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100058572,Zeam Media TV,zeam.com,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100058579,The E.W. Scripps Company News,scrippsnews.com,PUBLISHER,0,
+2026-12-16,Smaato,removed,1100058608,The E.W. Scripps Company STV,scrippsnews.com,PUBLISHER,0,
+2026-12-16,PubNative,changed,1018342,Nordeus (Zynga),topeleven.com,PUBLISHER,0,domain: 'zynga.com' → 'topeleven.com'
+2026-12-16,PubNative,changed,1018344,Gram Games (Zynga),zynga.com,PUBLISHER,0,domain: 'gram.gs' → 'zynga.com'
+2026-12-16,PubNative,changed,1018421,Peak (Zynga) - MAX,peak.com,PUBLISHER,0,name: 'Peak' → 'Peak (Zynga) - MAX'
+2026-12-16,E-Planning,changed,af5a107262468954,Brave People Ltd,bravepeople.co,PUBLISHER,0,domain: 'thebrave.io' → 'bravepeople.co'; seller_type: 'INTERMEDIARY' → 'PUBLISHER'
+2026-12-16,Improve Digital,added,1602_103991,Christophe RENZAHO,teradignews.rw,PUBLISHER,0,
+2026-12-16,Improve Digital,added,1602_105795,Hassan Assaf,keyplain.com,PUBLISHER,0,
+2026-12-16,Improve Digital,added,1602_122146,INFOMEDIA SAS,toutsurmesfinances.com,PUBLISHER,0,
+2026-12-16,Improve Digital,added,1602_133920,Natsuki Ikawa,sukikirai-vote.com,PUBLISHER,0,
+2026-12-16,Improve Digital,added,1602_15289,Scarpa Massimiliano,istantidigitali.com,PUBLISHER,0,
+2026-12-16,Improve Digital,added,1602_16062,Carlos Vergara Cano,actualidadenpsicologia.com,PUBLISHER,0,
+2026-12-16,Improve Digital,added,1602_50592,,blogdoedinho.pt,PUBLISHER,0,
+2026-12-16,Improve Digital,added,1602_57967,Luis Quiñones Orozco,leadguitar.mx,PUBLISHER,0,
+2026-12-16,Improve Digital,added,1602_86399,Maria natividad,comoir.net,PUBLISHER,0,
+2026-12-16,Improve Digital,added,1602_89580,BPR Publishing,budapestreporter.com,PUBLISHER,0,
+2026-12-16,Improve Digital,added,3098,AD+R Publicidade LTDA,loopert.com,PUBLISHER,0,
+2026-12-16,Improve Digital,added,905_23399459098,RADIO NL B.V.,radionl.fm,PUBLISHER,0,
+2026-12-16,Improve Digital,added,905_23400228296,165 Beats,hetiskoers.nl,PUBLISHER,0,
+2026-12-16,Improve Digital,removed,1602_102084,carlos Paez hernandez,cienciageek.com,PUBLISHER,0,
+2026-12-16,Improve Digital,removed,1602_110164,Maurizio Lodico,vivereancona.it,PUBLISHER,0,
+2026-12-16,Improve Digital,removed,1602_127945,Quentin Jassey,restaurant-thiers.fr,PUBLISHER,0,
+2026-12-16,Improve Digital,removed,1602_132344,Amir Hussain,highvalyriantranslators.com,PUBLISHER,0,
+2026-12-16,Improve Digital,removed,1602_14641,Baby und Kids Mallorca,baluuu.com,PUBLISHER,0,
+2026-12-16,Improve Digital,removed,1602_14786,Ramon Franco Lopez,zona-zero.net,PUBLISHER,0,
+2026-12-16,Improve Digital,removed,1602_14922,Aline Cristina dos Santos,vagasempregoconcursoparatodobrasil.com,PUBLISHER,0,
+2026-12-16,Improve Digital,removed,1602_19244,Ida Tesone,impariamoinsieme.com,PUBLISHER,0,
+2026-12-16,Improve Digital,removed,1602_34863,Erin Corral,crimiapuntes.site,PUBLISHER,0,
+2026-12-16,Improve Digital,removed,1602_41896,hicham Hejjaj,cuisinethermomix.com,PUBLISHER,0,
+2026-12-16,Improve Digital,removed,1602_43918,jamshaid aslam,firstbollynews.info,PUBLISHER,0,
+2026-12-16,Improve Digital,removed,1602_94594,Joaquin Prida,significadodeloscolores.com,PUBLISHER,0,
+2026-12-16,Improve Digital,removed,1602_9852,Nicolas Liger,histoire-france.net,PUBLISHER,0,
+2026-12-16,Improve Digital,changed,1602_117328,DYD Property S.L.,365animali.com,PUBLISHER,0,domain: 'bigodino.it' → '365animali.com'
+2026-12-16,Improve Digital,changed,1602_117742,"Diário de Coimbra, Lda",diarioleiria.pt,PUBLISHER,0,domain: 'diariocoimbra.pt' → 'diarioleiria.pt'
+2026-12-16,Improve Digital,changed,1602_118912,LTD PORT80,sport24.ge,PUBLISHER,0,domain: 'aura.ge' → 'sport24.ge'
+2026-12-16,Improve Digital,changed,1602_128683,Thi Kim Hoa,geschaefts-kompetenz.de,PUBLISHER,0,domain: 'millilitresengrammes.com' → 'geschaefts-kompetenz.de'
+2026-12-16,Improve Digital,changed,1602_131999,Stéphane Rodrigues,skywayback.com,PUBLISHER,0,domain: 'spectab.fr' → 'skywayback.com'
+2026-12-16,Improve Digital,changed,1602_32559,Marcel Rübesam,meine-reisen.net,PUBLISHER,0,domain: 'wohin-gehts.de' → 'meine-reisen.net'
+2026-12-16,Improve Digital,changed,1602_32783,Elvio  Leao,marilheu.com,PUBLISHER,0,domain: 'visivaglobal.eu' → 'marilheu.com'
+2026-12-16,Improve Digital,changed,1602_90089,hamaguchi susumu,babymetaltimes.com,PUBLISHER,0,domain: 'babymetal-news.com' → 'babymetaltimes.com'
+2026-12-16,Improve Digital,changed,1602_91251,Social Spider CIC,walthamforestecho.co.uk,PUBLISHER,0,domain: 'enfielddispatch.co.uk' → 'walthamforestecho.co.uk'
+2026-12-16,Improve Digital,changed,1602_922,Soft4web,iturf.fr,PUBLISHER,0,domain: 'alvinet.com' → 'iturf.fr'
+2026-12-16,Improve Digital,changed,1602_96211,Harshvardhan Mishra Harshvardhan Mishra,iotbyhvm.ooo,PUBLISHER,0,name: 'Harshavrdhan Mishra Harshavrdhan Mishra' → 'Harshvardhan Mishra Harshvardhan Mishra'
+2026-12-16,Improve Digital,changed,905_,Arturo Scarpaleggia,tuttopotenza.com,PUBLISHER,0,165 Beats | hetiskoers.nl | PUBLISHER +45 more  →  Arturo Scarpaleggia | tuttopotenza.com | PUBLISHER +43 more
+2026-12-16,InMobi,added,67d6dcc98cc74f29868fae2a6e696ea0,Almedia GmbH,almedia.co,PUBLISHER,0,
+2026-12-16,InMobi,added,aa3a992851234dc18fa69a5a49fb066a,Ebisu Soft Inc.,ebisu-soft.com,PUBLISHER,0,
+2026-12-16,InMobi,added,e9f3ff1de71e45d5afd9a744b1b570c0,PNCH APP Fitness,pnch.app,PUBLISHER,0,
+2026-12-16,InMobi,removed,064231a0559040248c53bb338fa0f4a8,"Townsquare Media, Inc - OB",google.com,INTERMEDIARY,0,
+2026-12-16,InMobi,removed,fe6bb971b63f47eabdf403a1f5cb91f4,Telstra - Google OB,google.com,INTERMEDIARY,0,
+2026-12-16,InMobi,changed,88e58ca1ec0a45908f00748ff883bdef,Viber Media SARL,viber.com,PUBLISHER,0,seller_type: 'BOTH' → 'PUBLISHER'
+2026-12-16,InMobi,changed,b261b5bdeb1f46adb2c0f1dab9549bf7,"Onesoft Global Co., Limited",onesoft.digital,PUBLISHER,0,"name: '3B COMPANY LIMITED' → 'Onesoft Global Co., Limited'; domain: '3b.studio' → 'onesoft.digital'"
+2026-12-16,Ogury,added,2261eeb1-8d8a-49d8-8cf8-38498d26ae10,FUNTAP JOINT STOCK COMPANY,corp.funtap.vn,PUBLISHER,0,
+2026-12-16,Ogury,added,76bf1440-9c5a-4ddc-90e9-95da9eef7b81,Rincón del Bienestar,worklaw.pro,PUBLISHER,0,
+2026-12-16,Ogury,added,94b07b20-e831-4b20-abe4-d423074cc9a7,Adtech Lab d.o.o.,adtechlab.eu,INTERMEDIARY,0,
+2026-12-16,Ogury,added,b5273ae3-52d8-4f85-8357-f20f01a43239,Madkid Games,madkidgames.com,PUBLISHER,0,
+2026-12-16,Ogury,added,dcc433dc-9565-4a03-a479-b4cdb4499d02,Mad Hook,madhook.io,PUBLISHER,0,
+2026-12-16,Ogury,removed,a78d2a22-a6e4-4411-a14a-45d89e46070d,TheSmartLocal Pte Ltd,thesmartlocal.com,PUBLISHER,0,
+2026-12-16,Ogury,changed,2af73c8c-44f8-4b04-9e07-03a15fa2a000,WEBenz,webenz.nl,PUBLISHER,0,domain: 'gebruikershandleiding.com' → 'webenz.nl'
+2026-12-16,33Across,changed,0013300001qk7vuAAA,"Encyclopedia Britannica, Inc.",britannica.com,PUBLISHER,0,"name: 'Encyclopaedia Britannica, Inc.' → 'Encyclopedia Britannica, Inc.'"
+2026-12-16,Seedtag,added,6ae4a01cd3c6f4e3144e0021,Nimbus Advertising Solutions Inc.,nimbus.co,INTERMEDIARY,0,
+2026-12-16,Seedtag,added,6aff63366429ce4d278b8ee6,SpinX Pte Ltd,spinx.io,INTERMEDIARY,0,
+2026-12-16,Seedtag,changed,59410bf6cdba5f08001ce726,SPACEFOOT SAS,spacefoot.com,INTERMEDIARY,0,seller_type: 'BOTH' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,59d351efc5268b0a009467f6,REWORLD MEDIA,reworldmedia.com,INTERMEDIARY,0,seller_type: 'BOTH' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,5a0998f2f2c89807005d53c2,Prisma Media,prismamedia.com,INTERMEDIARY,0,seller_type: 'BOTH' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,5a0b362ef70cd30a00e04139,Azerion Technology B.V.,adplay.it,INTERMEDIARY,0,seller_type: 'BOTH' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,5c6ef6ac84d3a80a00ad2374,Future plc.,futureplc.com,BOTH,0,seller_type: 'PUBLISHER' → 'BOTH'
+2026-12-16,Seedtag,changed,5cf9328d5d554e080040f805,FIGAROMEDIAS SAS,figaromedias.fr,INTERMEDIARY,0,seller_type: 'BOTH' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,5df364bdaf247b06000f6020,"CMI Media, LLC",cmimedia.com,INTERMEDIARY,0,seller_type: 'BOTH' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,5faaba33e3e8bc0600cade77,Clickio (ALZ Software Limited),clickio.com,INTERMEDIARY,0,seller_type: 'BOTH' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,6080063dafb6f106001d0e02,SKALDEN MEDIA,skalden-media.de,BOTH,0,seller_type: 'INTERMEDIARY' → 'BOTH'
+2026-12-16,Seedtag,changed,62d9686786b9c208002b9dd7,Young ID,youngid.fr,INTERMEDIARY,0,seller_type: 'BOTH' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,65b8eebc650a530007031fea,9gag,9gag.com,PUBLISHER,0,seller_type: 'BOTH' → 'PUBLISHER'
+2026-12-16,Seedtag,changed,65ccca845dc05200078f3728,quarter-media-technologies,quartermedia.de,BOTH,0,seller_type: 'INTERMEDIARY' → 'BOTH'
+2026-12-16,Seedtag,changed,65dc4fcc02812e0007dc8ceb,orange,orangeadvertising.fr,INTERMEDIARY,0,seller_type: 'PUBLISHER' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,65dc5c579160610007e01933,publihebdos,actu.fr,INTERMEDIARY,0,seller_type: 'PUBLISHER' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,661f97b5f4951f0007914462,SF MEDIA,sf.media,INTERMEDIARY,0,seller_type: 'PUBLISHER' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,66db0ad7d2f8e40007ac727f,Les Echos SA (Groupe Les Échos-Le Parisien),lesechosleparisien.fr,BOTH,0,seller_type: 'PUBLISHER' → 'BOTH'
+2026-12-16,Seedtag,changed,66fe7b85a5902800074cd402,https://luponmedia.com,luponmedia.com,INTERMEDIARY,0,seller_type: 'BOTH' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,674543421da1230007f6883e,https://www.366.fr/,366.fr,INTERMEDIARY,0,seller_type: 'PUBLISHER' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,68011633bc1ec10007f62708,Venatus Media Limited,venatus.com,INTERMEDIARY,0,seller_type: 'BOTH' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,6835e6e918c42800074cd31e,Solstice Media Pty Ltd,solsticemedia.com.au,BOTH,0,seller_type: 'PUBLISHER' → 'BOTH'
+2026-12-16,Seedtag,changed,691c9c8a09b7bb0007d5e5a8,Hubvisor SAS,hubvisor.io,INTERMEDIARY,0,seller_type: 'BOTH' → 'INTERMEDIARY'
+2026-12-16,Seedtag,changed,6a689fa2d8692c0007ec3f67,Adopstar Ltd,adopstar.com,INTERMEDIARY,0,seller_type: 'PUBLISHER' → 'INTERMEDIARY'
+2026-12-16,Index Exchange,added,223064,MAG Interactive AB (publ),maginteractive.com,PUBLISHER,0,
+2026-12-16,Index Exchange,changed,216151,Roku UK - ITV,itv.com,INTERMEDIARY,0,seller_type: 'PUBLISHER' → 'INTERMEDIARY'
