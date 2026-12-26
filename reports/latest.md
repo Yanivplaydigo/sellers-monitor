@@ -1,15 +1,15 @@
-*sellers.json monitor — 2026-12-25*
+*sellers.json monitor — 2026-12-26*
 
-🔔 Magnite (Rubicon Project): +0 added, −10 removed, ~0 changed (3,346 → 3,336)
-🔔 Xandr (AppNexus): +4 added, −0 removed, ~1 changed (1,190 → 1,194)
+🔔 Magnite (Rubicon Project): +2 added, −11 removed, ~0 changed (3,336 → 3,327)
+✅ Xandr (AppNexus): no changes (1,194 sellers)
 ✅ TripleLift: no changes (8,072 sellers)
 ✅ OpenX: no changes (8,424 sellers)
-✅ Equativ: no changes (2,756 sellers)
+🔔 Equativ: +0 added, −1 removed, ~0 changed (2,756 → 2,755)
 ✅ PubMatic: no changes (6,587 sellers)
-🔔 Media.net: +2 added, −1 removed, ~0 changed (2,294 → 2,295)
+✅ Media.net: no changes (2,295 sellers)
 ✅ FreeWheel: no changes (1,885 sellers)
 ✅ Zeta Global: no changes (159 sellers)
-🔔 LoopMe: +47 added, −1 removed, ~0 changed (9,064 → 9,110)
+✅ LoopMe: no changes (9,110 sellers)
 ✅ Epsilon (Conversant): no changes (1,136 sellers)
 ✅ Adform: no changes (692 sellers)
 ✅ Nexxen: no changes (1,581 sellers)
@@ -17,163 +17,133 @@
 ✅ Criteo: no changes (1,695 sellers)
 ⚠️ Sonobi: could not download sellers.json
 ✅ Bright Mountain Media: no changes (170 sellers)
-🔔 Sovrn: +0 added, −0 removed, ~1 changed (7,370 → 7,370)
-🔔 OneTag: +3 added, −2 removed, ~0 changed (2,375 → 2,376)
-✅ Sharethrough: no changes (5,258 sellers)
+✅ Sovrn: no changes (7,370 sellers)
+🔔 OneTag: +0 added, −2 removed, ~0 changed (2,376 → 2,374)
+🔔 Sharethrough: +0 added, −1 removed, ~0 changed (5,258 → 5,257)
 ✅ Smaato: no changes (2,143 sellers)
 ✅ PubNative: no changes (2,930 sellers)
 ✅ E-Planning: no changes (232 sellers)
-🔔 Improve Digital: +133 added, −57 removed, ~6 changed (19,097 → 19,173)
-🔔 InMobi: +11 added, −5 removed, ~0 changed (3,639 → 3,645)
-🔔 Ogury: +1 added, −2 removed, ~0 changed (877 → 876)
+🔔 Improve Digital: +63 added, −55 removed, ~7 changed (19,173 → 19,181)
+🔔 InMobi: +20 added, −3 removed, ~0 changed (3,645 → 3,662)
+🔔 Ogury: +3 added, −3 removed, ~0 changed (876 → 876)
 ✅ 33Across: no changes (2,181 sellers)
 ✅ Apester: no changes (406 sellers)
 ✅ Seedtag: no changes (1,119 sellers)
 ✅ Triton Digital: no changes (483 sellers)
-🔔 Index Exchange: +1 added, −0 removed, ~0 changed (4,061 → 4,062)
+✅ Index Exchange: no changes (4,062 sellers)
 ⚠️ Yieldmo: could not download sellers.json
 
 ### Magnite (Rubicon Project)
-*Removed (10)*
-• `17362` TRES EDITORIAL LTDA | editora3.com.br | PUBLISHER
-• `17506` Boone Newspapers Inc. | boonenewspapers.com | PUBLISHER
-• `18154` ALM Media, LLC | law.com | PUBLISHER
-• `22470` Asahi Shimbun Publications Inc. | asahi.com | PUBLISHER
-• `24934` SMART COMMUNICATIONS, INC. | smart.com.ph | PUBLISHER
-• `25302` PT PARAGON PRATAMA TEKNOLOGI | stickearn.com | PUBLISHER
-• `26570` Altinget AS | altinget.dk | PUBLISHER
-• `28773` The Weather Company, LLC | weather.com | PUBLISHER
-• `8238` 6Theory Media, LLC | allkpop.com | PUBLISHER
-• `9148` Gay Ad Network | gayadnetwork.com | INTERMEDIARY
-
-### Xandr (AppNexus)
-*Added (4)*
-• `11639` Kazan, Inc. | exceljet.com | PUBLISHER
-• `15059` Prequel Internet Trading, LTD. | prequel.tv | BOTH
-• `18156` Mobupps International Ltd | mobupps.com | INTERMEDIARY
-• `18202` Camino Labs Ltd | camino-labs.com | BOTH
-*Changed (1)*
-• `11459` seller_type: 'PUBLISHER' → 'BOTH'
-
-### Media.net
 *Added (2)*
-• `8CA2N85GS` WHYNAM MARKETING MANAGEMENT - FZCO | playmania.io | PUBLISHER
-• `8CAQA40LU` Test | test.com | PUBLISHER
-*Removed (1)*
-• `8CAOLRXU0` JamX | jamx.ai | INTERMEDIARY
+• `22022` Contrepoints | contrepoints.org | PUBLISHER
+• `28505` Screenomic FZ-LLC | wide.net | PUBLISHER
+*Removed (11)*
+• `10706` Multiply Media LLC | multiply.com | PUBLISHER
+• `11712` Nameberry, LLC | nameberry.com | PUBLISHER
+• `12008` Adweek, LLC | adweek.com | PUBLISHER
+• `14706` Tikuno Media LLC | opposingviews.com | PUBLISHER
+• `16848` Shared | shared.com | PUBLISHER
+• `18666` THE CHINA PRESS BERHAD | chinapress.com.my | PUBLISHER
+• `21372` Smarter Travel Media LLC | smartertravel.com | PUBLISHER
+• `26246` VIESTI - DM7 PLANEJAMENTO E TREINAMENTO LTDA | adzep.com.br | INTERMEDIARY
+• `6477` CareerBuilder LLC | careerbuilder.com | PUBLISHER
+• `8645` Coupons.com | coupons.com | PUBLISHER
+• `9178` Livingly Media, Inc | livingly.com | PUBLISHER
 
-### LoopMe
-*Added (47)*
-• `22970` Digital Turbine (Fyber) | fyber.com | INTERMEDIARY
-• `22983` InMobi Inc. | inmobi.com | INTERMEDIARY
-• `22994` Delicious Global Pty Ltd | deliciousglobal.com.au | PUBLISHER
-• `23043` POLICODE LTDA | deathlaps.com | PUBLISHER
-• `23044` ILL GAMES | illlboomba.blogspot.com | PUBLISHER
-• `23045` Kholifa Network | kholifa.com | PUBLISHER
-• `23046` Le Van Dung | mangareaderneko.bid | PUBLISHER
-• `23047` SODI TRADING & INV LLC | adymob.com | PUBLISHER
-• `23048` Bit Science Games LLC | bitsciencegames.com | PUBLISHER
-• `23049` Hongkong Magellan | magellantechlimited.com | PUBLISHER
-• `23050` Excellenda Technology | excellendatechnology.com | PUBLISHER
-• `23051` Standard Innovation | standardinnovation.com | PUBLISHER
-• `23052` PAGEONETECHNOLOGYCOL | pageonetechnologycol.com | PUBLISHER
-• `23053` Youda Network | udanet.cn | PUBLISHER
-• `23054` PellyJanet | gamesmaze.bitbucket.io | PUBLISHER
-• …and 32 more (see reports/changes.csv)
+### Equativ
 *Removed (1)*
-• `14839` BMEG ME FZ-LLC | m.dailyhunt.in | PUBLISHER
+• `6023-OB` Valnet2026 (via OB) | google.com | INTERMEDIARY
 
 ### ⚠️ Sonobi
 Download failed — kept previous snapshot.
 - https://sonobi.com/sellers.json: HTTPError: HTTP Error 502: Bad Gateway
 - https://www.sonobi.com/sellers.json: HTTPError: HTTP Error 502: Bad Gateway
 
-### Sovrn
-*Changed (1)*
-• `555140` domain: 'one.co.il' → 'opamarketplace.com'
-
 ### OneTag
-*Added (3)*
-• `6da4fb0291900b0` Vusumo Srl - IGN Italia | ign.com | PUBLISHER
-• `740e33bd4a2d1b9` Trade House Media | tradehouse.media | PUBLISHER
-• `758365a7f2d48e7` Healevate LLC | healevate.com | PUBLISHER
 *Removed (2)*
-• `7688389c28c50d4-OB` TELEVISAO VITORIA S.A. (via OB) | google.com | INTERMEDIARY
-• `979620cde5c3d69-OB` Venatus APP-OB | google.com | INTERMEDIARY
+• `92cc03845a5bf08` OmniCalculator | omnicalculator.com | PUBLISHER
+• `982ea8ee1086800-OB` samastipur news-OB | google.com | INTERMEDIARY
+
+### Sharethrough
+*Removed (1)*
+• `6023-OB` Valnet2026 (via OB) | google.com | INTERMEDIARY
 
 ### Improve Digital
-*Added (133)*
-• `1602_104204` daisuke igarashi | ouret.jp | PUBLISHER
-• `1602_116779` Digital Dream di Loredana Di Stefano | ricettadioggi.it | PUBLISHER
-• `1602_12558` Stefan Kobald | technikpirat.com | PUBLISHER
-• `1602_28569` HISSE ET OH | hisse-et-oh.com | PUBLISHER
-• `1602_35436` Ferreira Yamil | edencoinsblog.cf | PUBLISHER
-• `1602_45870` — | lechuguinos.com | PUBLISHER
-• `1602_85590` 79H Sagl | fabulinis.com | PUBLISHER
-• `1602_89639` Gnatepe médias | gnatepe.com | PUBLISHER
-• `1602_89732` Nikolaos Georgiadis | nikolaosanaximandros.gr | PUBLISHER
-• `1602_92829` Renan Ribeiro | tecnosblog.com | PUBLISHER
-• `1602_99033` Thomas Gabriel | eisrezepte.net | PUBLISHER
-• `545_43613` Dream studio rs | — | PUBLISHER
-• `545_43614` Fractured Light Studios L.L.C-FZ | — | PUBLISHER
-• `545_43615` Playful Bytes | — | PUBLISHER
-• `545_43616` shams | — | PUBLISHER
-• …and 118 more (see reports/changes.csv)
-*Removed (57)*
-• `545_42121` JSH Game Studios | — | PUBLISHER
-• `545_42122` ericblack233 | — | PUBLISHER
-• `545_42123` RowanStudios | — | PUBLISHER
-• `545_42124` Guerrero Labs | — | PUBLISHER
-• `545_42125` Deventeex | — | PUBLISHER
-• `545_42126` TaurusLabs | — | PUBLISHER
-• `545_42127` DUCKGAMES | — | PUBLISHER
-• `545_42128` Xuan Vu | — | PUBLISHER
-• `545_42129` Kalera | — | PUBLISHER
-• `545_42131` TTH STUDIO | — | PUBLISHER
-• `545_42132` SlipLap | — | PUBLISHER
-• `545_42133` ZIMOZ | — | PUBLISHER
-• `545_42134` Dreadlight Studios | — | PUBLISHER
-• `545_42135` Eular Games | — | PUBLISHER
-• `545_42136` Igris Studio | — | PUBLISHER
-• …and 42 more (see reports/changes.csv)
-*Changed (6)*
-• `1602_128685` domain: 'contentspiegel.de' → 'themenmagnet.de'
-• `1602_132036` domain: 'dailycarcheck.com' → 'backyardupgradehub.com'
-• `545_18200` domain: 'cookieclicker2.io' → 'motox3m.co'
-• `545_18271` domain: 'izongame.com' → 'vigoogame.com'
-• `545_30075` domain: 'playvitamahjong.com' → 'fruitninjagame.org'
-• `545_40559` domain: 'fnf-mod.io' → 'granny-games.com'
+*Added (63)*
+• `1602_110786` Mana Fukuda | minabl.com | PUBLISHER
+• `1602_134038` Oichi Konnyaku | oichikonnyaku.com | PUBLISHER
+• `1602_14279` Carolina del Fresno Granda | rockandblog.net | PUBLISHER
+• `1602_55140` Davide Donateo | databaseitalia.it | PUBLISHER
+• `1602_634` LA GROSSE RADIO | lagrosseradio.com | PUBLISHER
+• `1602_88228` Michel Rieck | riecks-filmkritiken.de | PUBLISHER
+• `1602_90596` Shinya Sumizawa | cococarenote.com | PUBLISHER
+• `1602_91053` Oleksandr Tatyanich | prostovkysno.com | PUBLISHER
+• `1602_94427` Grigoris Varnavas | maxmag.gr | PUBLISHER
+• `1602_9703` Apricus Ltd | pravda-tv.com | PUBLISHER
+• `545_43735` Infibolt Studios | — | PUBLISHER
+• `545_43736` Rickou | — | PUBLISHER
+• `545_43737` H-PlayForge Studios | — | PUBLISHER
+• `545_43738` BEASTAVY | — | PUBLISHER
+• `545_43739` ZOX Prime Studio | — | PUBLISHER
+• …and 48 more (see reports/changes.csv)
+*Removed (55)*
+• `1602_108658` Bialkó Ádám Csaba EV | receptkamra.hu | PUBLISHER
+• `1602_112088` Kozue Yamanishi | newdays-fresh.com | PUBLISHER
+• `1602_121241` Julien Rabusseau | rallye-sport.fr | PUBLISHER
+• `1602_123448` Kentaro Azuma | nihongobu.net | PUBLISHER
+• `1602_133205` Allgäu-Online-Verlag UG (haftungsbeschränkt) | new-facts.eu | PUBLISHER
+• `1602_43626` Álvaro Tiago de Moura Silva alvarosilva | profissoesempregos.com | PUBLISHER
+• `1602_74908` Purify Digital LTD | travelmiso.com | PUBLISHER
+• `1602_93261` Virginia Acebo Toledo | cubatramite.com | PUBLISHER
+• `545_42179` NajuOrange | — | PUBLISHER
+• `545_42180` LoopStar Games | — | PUBLISHER
+• `545_42181` VPC Apps | — | PUBLISHER
+• `545_42182` Ruida Interactive | — | PUBLISHER
+• `545_42183` Moruzartl | — | PUBLISHER
+• `545_42184` MadSun | — | PUBLISHER
+• `545_42185` Sole | — | PUBLISHER
+• …and 40 more (see reports/changes.csv)
+*Changed (7)*
+• `1602_10485` domain: 'telenicosia.it' → 'messinacalcio.org'
+• `1602_19150` domain: 'scudettomondiale.it' → 'scudettomondiale.eu'
+• `1602_34533` domain: 'dondeviven.com' → 'comovestirse.com'
+• `1602_96888` domain: 'g2015graman.top' → 'okurukotoba.tokyo'
+• `545_18200` domain: 'motox3m.co' → 'cookieclicker2.io'
+• `545_30075` domain: 'fruitninjagame.org' → 'playvitamahjong.com'
+• `545_30494` domain: 'quickgames.live' → ''
 
 ### InMobi
-*Added (11)*
-• `05ce1ef219a8474294a8200d6d7efc7e` DREAMY US INC | dreamyinc.com | PUBLISHER
-• `28a15035885b433b85513eb192caad34` Chaupal Studios | chaupalstudios.in | PUBLISHER
-• `435d27c2476b41ee8a99c566fd24164d` Mezbah ul alam | bdbanks.infolily.com | PUBLISHER
-• `6c9204a8e4df45f88314ae11b3f46b2f` alphatozed llc | alphatozed.com | PUBLISHER
-• `79ae54c344fe40f4b0f1ef00d3ba569c` LOPPI POPPI MAS'ULIYATI CHEKLANGAN JAMIYAT | steptwo.me | PUBLISHER
-• `90168637839d40848fb85e6a989f29f2` Keep It Simple | simplehiragana-app.web.app | PUBLISHER
-• `bb15bede9dd34158bba1428418d96e0e` Ignacio Garcés | iggarces.github.io | PUBLISHER
-• `ecc09ce873e249f7af1992bb4d364485` Sk Mostafa | zalika.in | PUBLISHER
-• `edc70051fab94c9b8afef39a75759ffc` Toan Dao | toandao2002.github.io | PUBLISHER
-• `fcfdb517fa884dda881a5f3ecfcc644f` LEBEDUSHKA, MCHJ XK | lebedushka.com | PUBLISHER
-• `fdd7ca1fa35642849eb98f329bbb4eed` Godspear Games | godspeargames.com | PUBLISHER
-*Removed (5)*
-• `273ba2b4a4484bc0a98ff6818100fe71` Ebuzer Demir | injahlabs.github.io | PUBLISHER
-• `3d67e58cb01b422a8eead2b0d25adf9e` Minute.ly | minute-ly.com | BOTH
-• `a7d7d22a322b41e7bbb60d966ed29851` samreet labs | samreetlabs.com | PUBLISHER
-• `fbca6108bc494606a68a1794e8bf4aa7` Story Entertainment, Inc. | zentenmatch.com | PUBLISHER
-• `fd200aa0d5a0498eb48f63c5b21abf23` inventionhill | inventionhill.com | PUBLISHER
+*Added (20)*
+• `1499f9f3a5ce4ba9af0545567a255183` Individual Entrepreneur Sergey Belousov | patephone.com | PUBLISHER
+• `1921f48777734f0ab0dabad03bf55831` AHMET BAHADIR YAZICI | byte-verse.netlify.app | PUBLISHER
+• `1f66d42b049e41f89d0a5dedb43b6868` Craox Technologies LLP. | craox.com | PUBLISHER
+• `1fd35f865984435fb782c7cc3f2c1e8e` Yunnan Yanmengliang Technology Co., Ltd. | crownread.net | PUBLISHER
+• `38c4dce9b8064d5483d3b75c9492590d` ONEUNIVERSE Co., Ltd. | oneuniverse.co.kr | PUBLISHER
+• `5138cee4ae694fcfb51ad310538f8917` Digital Apps Technologies | digitalappstechnologies.com | PUBLISHER
+• `547ac64a60c84aa29dd9fe9131c92167` Bretzel Games | bretzelgames.com | PUBLISHER
+• `554c5054237249afa5bc8520f9d55b4b` Balance | balance-x.com | PUBLISHER
+• `58482a8e41e44ccb84e7ce5874af3c17` VihangaOne | vihangaone.com | PUBLISHER
+• `663224cf2118464a95bb2039a1cdcce9` Dreamsoft Innovations Private Limited | dreamsoftin.com | PUBLISHER
+• `6a3b046e001447b18c8cd3a21418016b` Stackjoy LLC | stackjoy.gg | PUBLISHER
+• `9ef3c01d987542f3812a6c0b80b50ab9` CarryOn Games, Inc. | carryon.games | PUBLISHER
+• `a8e8918517af44bca9153ee56f577e47` NECESSITIES FOR E-COMMERCE CO. | onfire-app.com | PUBLISHER
+• `b67ecf82c9e9432399becf06c8ced1ae` Hotseller Co., Ltd. | google.com | INTERMEDIARY
+• `b97df9b50d874aa69e96e03ae447682f` Woowa Brothers | google.com | INTERMEDIARY
+• …and 5 more (see reports/changes.csv)
+*Removed (3)*
+• `0a0fce1360fb4342956ada2f93f60ca0` AZRIO TECH | azriotech.com | PUBLISHER
+• `9a28e77cec064aa7a46040a373445f39` TPV-Media | tpvapps.com | PUBLISHER
+• `c72afad76241478d9e07cf721a2a7d04` AppStoneLab Private Limited | appstonelab.com | PUBLISHER
 
 ### Ogury
-*Added (1)*
-• `e65e4d05-2c28-47e9-9018-08fcdbf97597` Apple Seed Ptd Ltd | theindependent.sg | PUBLISHER
-*Removed (2)*
-• `112b84d2-da8b-4119-8efa-396a48742051` RP Digital GmbH | rp-online.de | PUBLISHER
-• `7fe1a6be-ee07-4693-b6ab-6e558af4d727` Fun Drive Games INC | fundrivegames.com | PUBLISHER
-
-### Index Exchange
-*Added (1)*
-• `223259` Mohamed Ahmed (via Google OB) | google.com | INTERMEDIARY
+*Added (3)*
+• `260f8f9c-5adc-46ca-9418-ed6ad8948af7` THUNDER MONETIZATION PTE. LTD. | thunder-monetize.com | INTERMEDIARY
+• `65344de4-74b0-446b-9ef2-43e6ccca4b4f` Metup | metup.it | PUBLISHER
+• `a9668cfa-383c-4c16-90b1-a6f711b2e6ae` Simple Technologies | app-ads-txt-hosting-52f40.web.app | PUBLISHER
+*Removed (3)*
+• `733164463de2a943f95cac40567dc53c` NETROKEN INC | netroken.ca | PUBLISHER
+• `bb173fd4-b0de-495a-a046-fd3b8a5c73fd` GPDesarrollosYVideos | academiaqa.com | PUBLISHER
+• `c4efee6b-fdb1-4893-a2d0-e6f9eee55402` Postype Inc. | postype.com | PUBLISHER
 
 ### ⚠️ Yieldmo
 Download failed — kept previous snapshot.
